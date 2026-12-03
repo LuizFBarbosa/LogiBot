@@ -1,0 +1,21 @@
+{
+  "schema": 1, "id": "a1-07", "chapter": 1, "order": 13,
+  "title": {"pt": "Trilho de Faíscas", "en": "Spark Rail"},
+  "teaches": ["rail"],
+  "grid": {"w": 7, "h": 4, "tiles": ["#######", "..>>v##", "####v##", "####>>."]},
+  "entities": [
+    {"type": "android", "x": 0, "y": 1, "dir": "E"},
+    {"type": "sphere", "x": 1, "y": 1, "color": "none"},
+    {"type": "receiver", "x": 6, "y": 3, "id": "r1"}
+  ],
+  "goal": {"allActive": ["r1"]},
+  "allowedCommands": ["ANDAR", "GIRAR_ESQ", "GIRAR_DIR", "PEGAR", "SOLTAR"],
+  "memorySlots": 6, "parSlots": 3, "parTicks": 3, "energyBudget": 30,
+  "predict": {"enabled": true, "mode": "sphereFinalTile", "target": "sphere:0"},
+  "referenceSolution": ["PEGAR","ANDAR","SOLTAR"],
+  "hints": {
+    "pt": ["Os trilhos levam a esfera sozinhos: o Android não consegue andar sobre eles.", "Uma esfera solta sobre um trilho rola seguindo a seta de cada tile até chegar ao receptor.", "Pegue a esfera, aproxime-se até ficar de frente para o início do trilho e solte-a ali."],
+    "en": ["Rails carry the sphere by themselves: the Android cannot walk on them.", "A sphere dropped on a rail rolls following each tile's arrow until it reaches the receiver.", "Pick up the sphere, step up to face the start of the rail, and drop it there."]
+  },
+  "story": null
+}

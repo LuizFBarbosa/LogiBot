@@ -1,0 +1,30 @@
+{
+  "schema": 1,
+  "id": "a1-13",
+  "chapter": 1,
+  "order": 10,
+  "title": {"pt": "Pente", "en": "Comb"},
+  "teaches": ["loop"],
+  "grid": {"w": 8, "h": 3, "tiles": ["#.#.#.##", "........", "########"]},
+  "entities": [
+    {"type": "android", "x": 0, "y": 1, "dir": "E"},
+    {"type": "sphere", "x": 1, "y": 1, "color": "none"},
+    {"type": "sphere", "x": 3, "y": 1, "color": "none"},
+    {"type": "sphere", "x": 5, "y": 1, "color": "none"},
+    {"type": "receiver", "x": 1, "y": 0, "id": "r1"},
+    {"type": "receiver", "x": 3, "y": 0, "id": "r2"},
+    {"type": "receiver", "x": 5, "y": 0, "id": "r3"}
+  ],
+  "goal": {"allActive": ["r1", "r2", "r3"]},
+  "allowedCommands": ["ANDAR", "GIRAR_ESQ", "GIRAR_DIR", "PEGAR", "SOLTAR", "REPETIR"],
+  "memorySlots": 10,
+  "parSlots": 7,
+  "parTicks": 18,
+  "predict": {"enabled": false},
+  "referenceSolution": [{"op": "REPETIR", "n": 3, "body": ["PEGAR", "ANDAR", "GIRAR_ESQ", "SOLTAR", "GIRAR_DIR", "ANDAR"]}],
+  "hints": {
+    "pt": ["Três esferas, cada uma embaixo do seu receptor.", "Cada entrega é igual à anterior. Descubra o trecho que se repete.", "Uma volta do laço: pegar, avançar, entregar em cima, voltar a olhar para a frente e dar mais um passo."],
+    "en": ["Three spheres, each one below its receiver.", "Every delivery is the same as the previous one. Find the stretch that repeats.", "One round of the loop: pick up, step forward, deliver up, face forward again and take one more step."]
+  },
+  "story": null
+}

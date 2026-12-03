@@ -1,0 +1,28 @@
+{
+  "schema": 1,
+  "id": "a2-09",
+  "chapter": 2,
+  "order": 2,
+  "title": {"pt": "Luz Dupla", "en": "Double Light"},
+  "teaches": ["lever"],
+  "grid": {"w": 7, "h": 3, "tiles": [".#.##..", ".......", "#######"]},
+  "entities": [
+    {"type": "android", "x": 0, "y": 1, "dir": "E"},
+    {"type": "lamp", "x": 0, "y": 0, "id": "k1", "input": "l1"},
+    {"type": "lever", "x": 2, "y": 0, "id": "l1"},
+    {"type": "lever", "x": 5, "y": 0, "id": "l2"},
+    {"type": "lamp", "x": 6, "y": 0, "id": "k2", "input": "l2"}
+  ],
+  "goal": {"allActive": ["k1", "k2"]},
+  "allowedCommands": ["ANDAR", "GIRAR_ESQ", "GIRAR_DIR", "PEGAR", "SOLTAR", "ACIONAR", "REPETIR"],
+  "memorySlots": 12,
+  "parSlots": 7,
+  "parTicks": 12,
+  "predict": {"enabled": false},
+  "referenceSolution": [{"op": "REPETIR", "n": 2, "body": ["ANDAR", "ANDAR", "GIRAR_ESQ", "ACIONAR", "GIRAR_DIR", "ANDAR"]}],
+  "hints": {
+    "pt": ["Cada lâmpada tem a sua alavanca.", "Siga o fio de cada lâmpada até a alavanca que a controla.", "Pare embaixo de cada alavanca, olhe para ela e acione; depois siga até a próxima."],
+    "en": ["Each lamp has its own lever.", "Follow each lamp's wire to the lever that controls it.", "Stop below each lever, face it and activate; then move on to the next one."]
+  },
+  "story": null
+}

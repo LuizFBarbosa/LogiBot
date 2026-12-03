@@ -1,0 +1,329 @@
+{
+    "schema": 1,
+    "levels": [
+        {
+            "id": "a1-01",
+            "hash": "c8e913e55f243f67",
+            "parSlots": 6,
+            "parTicks": 6
+        },
+        {
+            "id": "a1-02",
+            "hash": "008604ca31c8c29d",
+            "parSlots": 6,
+            "parTicks": 6
+        },
+        {
+            "id": "a1-03",
+            "hash": "1e978a13f932b503",
+            "parSlots": 9,
+            "parTicks": 9
+        },
+        {
+            "id": "a1-04",
+            "hash": "049316c4bb69edaa",
+            "parSlots": 4,
+            "parTicks": 11
+        },
+        {
+            "id": "a1-05",
+            "hash": "ce75063a2990db48",
+            "parSlots": 7,
+            "parTicks": 14
+        },
+        {
+            "id": "a1-06",
+            "hash": "e02e89a394d51f18",
+            "parSlots": 9,
+            "parTicks": 24
+        },
+        {
+            "id": "a1-07",
+            "hash": "9b27422c796237d0",
+            "parSlots": 3,
+            "parTicks": 3
+        },
+        {
+            "id": "a1-08",
+            "hash": "514baa72624e0eb7",
+            "parSlots": 10,
+            "parTicks": 14
+        },
+        {
+            "id": "a1-09",
+            "hash": "9538b454642ac8c3",
+            "parSlots": 8,
+            "parTicks": 8
+        },
+        {
+            "id": "a1-10",
+            "hash": "89a6a822c5a633aa",
+            "parSlots": 9,
+            "parTicks": 9
+        },
+        {
+            "id": "a1-11",
+            "hash": "40d5ee246453c85d",
+            "parSlots": 14,
+            "parTicks": 14
+        },
+        {
+            "id": "a1-12",
+            "hash": "8d6beaa8e780c137",
+            "parSlots": 7,
+            "parTicks": 18
+        },
+        {
+            "id": "a1-13",
+            "hash": "a4f48a2348c3a01b",
+            "parSlots": 7,
+            "parTicks": 18
+        },
+        {
+            "id": "a1-14",
+            "hash": "c54cae4c81aeaa84",
+            "parSlots": 9,
+            "parTicks": 14
+        },
+        {
+            "id": "a1-15",
+            "hash": "e69a1fed4fba90b7",
+            "parSlots": 7,
+            "parTicks": 12
+        },
+        {
+            "id": "a1-16",
+            "hash": "cdc7506b9d84bfcc",
+            "parSlots": 6,
+            "parTicks": 7
+        },
+        {
+            "id": "a1-17",
+            "hash": "c6b08877b7eb2955",
+            "parSlots": 16,
+            "parTicks": 16
+        },
+        {
+            "id": "a1-18",
+            "hash": "bd5015035bcac9d6",
+            "parSlots": 8,
+            "parTicks": 16
+        },
+        {
+            "id": "a1-19",
+            "hash": "5631abefdc07bd53",
+            "parSlots": 8,
+            "parTicks": 28
+        },
+        {
+            "id": "a1-20",
+            "hash": "7c620be367599339",
+            "parSlots": 9,
+            "parTicks": 24
+        },
+        {
+            "id": "a2-01",
+            "hash": "d1b416696fd90ede",
+            "parSlots": 3,
+            "parTicks": 5
+        },
+        {
+            "id": "a2-02",
+            "hash": "118b026612d10163",
+            "parSlots": 9,
+            "parTicks": 11
+        },
+        {
+            "id": "a2-03",
+            "hash": "78ea00f0dbb55a36",
+            "parSlots": 9,
+            "parTicks": 13
+        },
+        {
+            "id": "a2-04",
+            "hash": "50f7a2ce6dcd2904",
+            "parSlots": 6,
+            "parTicks": 10
+        },
+        {
+            "id": "a2-05",
+            "hash": "45967d4b9eddf96a",
+            "parSlots": 6,
+            "parTicks": 10
+        },
+        {
+            "id": "a2-06",
+            "hash": "46cd2d30351a401d",
+            "parSlots": 9,
+            "parTicks": 14
+        },
+        {
+            "id": "a2-07",
+            "hash": "42dfd39fa5171671",
+            "parSlots": 15,
+            "parTicks": 17
+        },
+        {
+            "id": "a2-08",
+            "hash": "9bd289797285f61c",
+            "parSlots": 11,
+            "parTicks": 16
+        },
+        {
+            "id": "a2-09",
+            "hash": "a94b77f325133e6a",
+            "parSlots": 7,
+            "parTicks": 12
+        },
+        {
+            "id": "a2-10",
+            "hash": "8d482230a264022b",
+            "parSlots": 9,
+            "parTicks": 14
+        },
+        {
+            "id": "a2-11",
+            "hash": "8f39749709f8ee75",
+            "parSlots": 6,
+            "parTicks": 8
+        },
+        {
+            "id": "a2-12",
+            "hash": "b20b3696c3ad9144",
+            "parSlots": 9,
+            "parTicks": 10
+        },
+        {
+            "id": "a2-13",
+            "hash": "13a346cc6a4e7d32",
+            "parSlots": 9,
+            "parTicks": 13
+        },
+        {
+            "id": "a2-14",
+            "hash": "b1a29b33c01a21b9",
+            "parSlots": 6,
+            "parTicks": 10
+        },
+        {
+            "id": "a2-15",
+            "hash": "292510f7c7928506",
+            "parSlots": 9,
+            "parTicks": 14
+        },
+        {
+            "id": "a2-16",
+            "hash": "9fcfe83a278c3baa",
+            "parSlots": 10,
+            "parTicks": 12
+        },
+        {
+            "id": "a2-17",
+            "hash": "9e615e3564b88d52",
+            "parSlots": 11,
+            "parTicks": 18
+        },
+        {
+            "id": "a2-18",
+            "hash": "f7348197f3f97dff",
+            "parSlots": 9,
+            "parTicks": 18
+        },
+        {
+            "id": "a2-19",
+            "hash": "844294d2e88f94b8",
+            "parSlots": 9,
+            "parTicks": 12
+        },
+        {
+            "id": "a2-20",
+            "hash": "bd755e1f504ce2b6",
+            "parSlots": 14,
+            "parTicks": 19
+        },
+        {
+            "id": "a3-01",
+            "hash": "7b30aa985fd819a6",
+            "parSlots": 7,
+            "parTicks": 21
+        },
+        {
+            "id": "a3-02",
+            "hash": "eeb8bc4a09e87917",
+            "parSlots": 9,
+            "parTicks": 24
+        },
+        {
+            "id": "a3-03",
+            "hash": "0740606767205223",
+            "parSlots": 7,
+            "parTicks": 23
+        },
+        {
+            "id": "a3-04",
+            "hash": "571889ba6948adf5",
+            "parSlots": 10,
+            "parTicks": 25
+        },
+        {
+            "id": "a3-05",
+            "hash": "9152e6fbae8a938c",
+            "parSlots": 11,
+            "parTicks": 19
+        },
+        {
+            "id": "a3-06",
+            "hash": "611d7c9ffbc8c1a8",
+            "parSlots": 12,
+            "parTicks": 16
+        },
+        {
+            "id": "a3-07",
+            "hash": "4126c46ad20e796e",
+            "parSlots": 8,
+            "parTicks": 25
+        },
+        {
+            "id": "a3-08",
+            "hash": "d4ceedb16ab7297f",
+            "parSlots": 12,
+            "parTicks": 24
+        },
+        {
+            "id": "a3-09",
+            "hash": "48c95913f6a79c87",
+            "parSlots": 6,
+            "parTicks": 20
+        },
+        {
+            "id": "a3-10",
+            "hash": "add9fab7cbc364c7",
+            "parSlots": 9,
+            "parTicks": 12
+        },
+        {
+            "id": "a3-11",
+            "hash": "0085a454a3034544",
+            "parSlots": 8,
+            "parTicks": 10
+        },
+        {
+            "id": "a3-12",
+            "hash": "48ed7668f1c495c5",
+            "parSlots": 7,
+            "parTicks": 26
+        },
+        {
+            "id": "a3-13",
+            "hash": "5cfbf4839d40a28b",
+            "parSlots": 8,
+            "parTicks": 23
+        },
+        {
+            "id": "a3-14",
+            "hash": "05c7e2e8a9709388",
+            "parSlots": 9,
+            "parTicks": 30
+        }
+    ]
+}

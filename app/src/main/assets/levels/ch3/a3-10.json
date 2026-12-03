@@ -1,0 +1,29 @@
+{
+  "schema": 1,
+  "id": "a3-10",
+  "chapter": 3,
+  "order": 3,
+  "title": {"pt": "Vermelho ou Azul", "en": "Red or Blue"},
+  "teaches": ["conditional", "color"],
+  "grid": {"w": 5, "h": 4, "tiles": ["##v##", "##v##", "##v##", "#...#"]},
+  "entities": [
+    {"type": "android", "x": 2, "y": 3, "dir": "N"},
+    {"type": "sphere", "x": 2, "y": 2, "color": "red"},
+    {"type": "sphere", "x": 2, "y": 1, "color": "blue"},
+    {"type": "sphere", "x": 2, "y": 0, "color": "red"},
+    {"type": "receiver", "x": 1, "y": 3, "id": "rv", "color": "red"},
+    {"type": "receiver", "x": 3, "y": 3, "id": "ra", "color": "blue"}
+  ],
+  "goal": {"allActive": ["rv", "ra"], "deliverAll": true},
+  "allowedCommands": ["ANDAR", "GIRAR_ESQ", "GIRAR_DIR", "PEGAR", "SOLTAR", "REPETIR", "SE", "REPETIR_ATE"],
+  "memorySlots": 9,
+  "parSlots": 9,
+  "parTicks": 12,
+  "predict": {"enabled": false},
+  "referenceSolution": [{"op": "REPETIR", "n": 3, "body": ["PEGAR", {"op": "SE", "cond": "COR_VERMELHO", "then": ["GIRAR_ESQ", "SOLTAR", "GIRAR_DIR"], "else": ["GIRAR_DIR", "SOLTAR", "GIRAR_ESQ"]}]}],
+  "hints": {
+    "pt": ["Três esferas descem pelo trilho, e cada receptor aceita uma só cor.", "SE decide entre dois caminhos olhando um sensor, como a cor da esfera que o Android segura.", "Em cada volta: pegue a esfera; SE for vermelha entregue de um lado, SENÃO do outro, e volte a olhar para o trilho."],
+    "en": ["Three spheres come down the rail, and each receiver accepts only one color.", "IF chooses between two paths by reading a sensor, like the color of the sphere the Android holds.", "Each round: pick up the sphere; IF it is red deliver to one side, ELSE to the other, and face the rail again."]
+  },
+  "story": null
+}

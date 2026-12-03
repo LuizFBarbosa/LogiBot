@@ -1,0 +1,21 @@
+{
+  "schema": 1, "id": "a1-05", "chapter": 1, "order": 9,
+  "title": {"pt": "Escada de Luz", "en": "Staircase of Light"},
+  "teaches": ["loop"],
+  "grid": {"w": 5, "h": 4, "tiles": ["..~~~", "~..~~", "~~..~", "~~~.."]},
+  "entities": [
+    {"type": "android", "x": 0, "y": 0, "dir": "E"},
+    {"type": "sphere", "x": 1, "y": 0, "color": "none"},
+    {"type": "receiver", "x": 4, "y": 3, "id": "r1"}
+  ],
+  "goal": {"allActive": ["r1"]},
+  "allowedCommands": ["ANDAR", "GIRAR_ESQ", "GIRAR_DIR", "PEGAR", "SOLTAR", "REPETIR"],
+  "memorySlots": 10, "parSlots": 7, "parTicks": 14, "energyBudget": 56,
+  "predict": {"enabled": false},
+  "referenceSolution": ["PEGAR", {"op":"REPETIR","n":3,"body":["ANDAR","GIRAR_DIR","ANDAR","GIRAR_ESQ"]}, "SOLTAR"],
+  "hints": {
+    "pt": ["O caminho forma uma escada: o mesmo desenho se repete.", "Procure o menor trecho que se repete e coloque-o dentro de um REPETIR. O giro também faz parte do trecho.", "O trecho que se repete tem 4 blocos e começa com ANDAR. Estrutura: PEGAR, REPETIR ? { ?, ?, ?, ? }, SOLTAR."],
+    "en": ["The path forms a staircase: the same pattern repeats.", "Find the shortest stretch that repeats and put it inside a REPEAT. The turn is part of that stretch.", "The repeating stretch has 4 blocks and starts with WALK. Structure: pick up, REPEAT ? { ?, ?, ?, ? }, drop."]
+  },
+  "story": null
+}

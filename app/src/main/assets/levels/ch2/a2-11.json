@@ -1,0 +1,32 @@
+{
+  "schema": 1,
+  "id": "a2-11",
+  "chapter": 2,
+  "order": 5,
+  "title": {"pt": "Dois Tanques", "en": "Two Tanks"},
+  "teaches": ["valve", "gate"],
+  "grid": {"w": 7, "h": 3, "tiles": ["#.#.#.#", "#.....#", "#.#.#.#"]},
+  "entities": [
+    {"type": "android", "x": 1, "y": 1, "dir": "N"},
+    {"type": "valve", "x": 1, "y": 0, "id": "v1"},
+    {"type": "pipe", "id": "p1", "valve": "v1", "path": [[0, 0], [0, 1], [0, 2]]},
+    {"type": "tank", "x": 1, "y": 2, "id": "t1", "pipe": "p1"},
+    {"type": "valve", "x": 5, "y": 0, "id": "v2"},
+    {"type": "pipe", "id": "p2", "valve": "v2", "path": [[6, 0], [6, 1], [6, 2]]},
+    {"type": "tank", "x": 5, "y": 2, "id": "t2", "pipe": "p2"},
+    {"type": "gate", "x": 3, "y": 0, "id": "g1", "op": "AND", "inputs": ["t1", "t2"]},
+    {"type": "lamp", "x": 3, "y": 2, "id": "k1", "input": "g1"}
+  ],
+  "goal": {"allActive": ["k1"]},
+  "allowedCommands": ["ANDAR", "GIRAR_ESQ", "GIRAR_DIR", "PEGAR", "SOLTAR", "ACIONAR", "REPETIR"],
+  "memorySlots": 9,
+  "parSlots": 6,
+  "parTicks": 8,
+  "predict": {"enabled": false},
+  "referenceSolution": ["ACIONAR", "GIRAR_DIR", {"op": "REPETIR", "n": 4, "body": ["ANDAR"]}, "GIRAR_ESQ", "ACIONAR"],
+  "hints": {
+    "pt": ["A lâmpada precisa dos dois tanques cheios.", "Cada válvula enche um tanque, e a porta lógica AND só liga com os dois.", "Abra as duas válvulas; o líquido termina de encher sozinho depois."],
+    "en": ["The lamp needs both tanks full.", "Each valve fills one tank, and the AND gate only turns on with both.", "Open both valves; the liquid finishes filling by itself afterwards."]
+  },
+  "story": null
+}

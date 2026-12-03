@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "id": "a3-09",
+  "chapter": 3,
+  "order": 1,
+  "title": {"pt": "Trilho Sinuoso", "en": "Winding Rail"},
+  "teaches": ["conditional", "sensor"],
+  "grid": {"w": 5, "h": 5, "tiles": [">>>>v", "v<<<<", ">>>>B", "###.#", "###.#"]},
+  "entities": [
+    {"type": "android", "x": 3, "y": 3, "dir": "N"},
+    {"type": "sphere", "x": 0, "y": 0, "color": "none"},
+    {"type": "receiver", "x": 3, "y": 4, "id": "r1"}
+  ],
+  "goal": {"allActive": ["r1"]},
+  "allowedCommands": ["ANDAR", "GIRAR_ESQ", "GIRAR_DIR", "PEGAR", "SOLTAR", "REPETIR", "SE", "REPETIR_ATE"],
+  "memorySlots": 6,
+  "parSlots": 6,
+  "parTicks": 20,
+  "predict": {"enabled": false},
+  "referenceSolution": [{"op": "REPETIR_ATE", "cond": "ESFERA_A_FRENTE", "body": ["GIRAR_DIR"]}, "PEGAR", "GIRAR_DIR", "GIRAR_DIR", "SOLTAR"],
+  "hints": {
+    "pt": ["A esfera percorre o trilho inteiro antes de chegar até você.", "REPETIR ATÉ repete um bloco até um sensor ficar verdadeiro. Ele espera o tempo que for preciso.", "Gire até a esfera estar à sua frente; depois pegue e entregue no receptor atrás de você."],
+    "en": ["The sphere travels the whole rail before it reaches you.", "REPEAT UNTIL repeats a block until a sensor becomes true. It waits as long as needed.", "Turn until the sphere is in front of you; then pick it up and deliver it to the receiver behind you."]
+  },
+  "story": null
+}

@@ -1,0 +1,28 @@
+{
+  "schema": 1,
+  "id": "a2-02",
+  "chapter": 2,
+  "order": 3,
+  "title": {"pt": "A Porta", "en": "The Door"},
+  "teaches": ["door"],
+  "grid": {"w": 8, "h": 3, "tiles": ["##.#####", "........", "########"]},
+  "entities": [
+    {"type": "android", "x": 0, "y": 1, "dir": "E"},
+    {"type": "sphere", "x": 1, "y": 1, "color": "none"},
+    {"type": "lever", "x": 2, "y": 0, "id": "l1"},
+    {"type": "door", "x": 4, "y": 1, "id": "d1", "input": "l1"},
+    {"type": "receiver", "x": 7, "y": 1, "id": "r1"}
+  ],
+  "goal": {"allActive": ["r1"]},
+  "allowedCommands": ["ANDAR", "GIRAR_ESQ", "GIRAR_DIR", "PEGAR", "SOLTAR", "ACIONAR", "REPETIR"],
+  "memorySlots": 11,
+  "parSlots": 9,
+  "parTicks": 11,
+  "predict": {"enabled": false},
+  "referenceSolution": ["PEGAR", {"op": "REPETIR", "n": 2, "body": ["ANDAR"]}, "GIRAR_ESQ", "ACIONAR", "GIRAR_DIR", {"op": "REPETIR", "n": 4, "body": ["ANDAR"]}, "SOLTAR"],
+  "hints": {
+    "pt": ["Uma porta fechada bloqueia o corredor. Descubra o que a controla.", "A porta fica aberta enquanto a alavanca estiver ligada.", "Pegue a esfera, pare embaixo da alavanca, vire-se para ela e use ACIONAR antes de seguir."],
+    "en": ["A closed door blocks the corridor. Find out what controls it.", "The door stays open while the lever is on.", "Pick up the sphere, stop below the lever, face it and ACTIVATE before moving on."]
+  },
+  "story": null
+}

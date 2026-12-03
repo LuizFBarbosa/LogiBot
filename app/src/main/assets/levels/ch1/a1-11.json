@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "id": "a1-11",
+  "chapter": 1,
+  "order": 6,
+  "title": {"pt": "Beira do Abismo", "en": "Edge of the Abyss"},
+  "teaches": ["turn"],
+  "grid": {"w": 6, "h": 4, "tiles": [".~~~~~", "..~~~~", "~...~~", "~~~..."]},
+  "entities": [
+    {"type": "android", "x": 0, "y": 0, "dir": "S"},
+    {"type": "sphere", "x": 0, "y": 1, "color": "none"},
+    {"type": "receiver", "x": 5, "y": 3, "id": "r1"}
+  ],
+  "goal": {"allActive": ["r1"]},
+  "allowedCommands": ["ANDAR", "GIRAR_ESQ", "GIRAR_DIR", "PEGAR", "SOLTAR"],
+  "memorySlots": 16,
+  "parSlots": 14,
+  "parTicks": 14,
+  "predict": {"enabled": false},
+  "referenceSolution": ["PEGAR", "ANDAR", "GIRAR_ESQ", "ANDAR", "GIRAR_DIR", "ANDAR", "GIRAR_ESQ", "ANDAR", "ANDAR", "GIRAR_DIR", "ANDAR", "GIRAR_ESQ", "ANDAR", "SOLTAR"],
+  "hints": {
+    "pt": ["Um passo em falso e o Android cai no vazio.", "Siga as casas de chão com cuidado: depois de cada passo, veja para onde o caminho vira.", "O caminho desce em degraus irregulares; conte os passos de cada trecho antes de virar."],
+    "en": ["One wrong step and the Android falls into the void.", "Follow the floor tiles carefully: after each step, check where the path turns.", "The path goes down in uneven steps; count the steps of each stretch before turning."]
+  },
+  "story": null
+}

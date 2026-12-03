@@ -1,0 +1,32 @@
+{
+  "schema": 1,
+  "id": "a3-13",
+  "chapter": 3,
+  "order": 11,
+  "title": {"pt": "Coletor Invertido", "en": "Upside-Down Collector"},
+  "teaches": ["conditional"],
+  "grid": {"w": 9, "h": 3, "tiles": ["#########", ".........", "#.##..#.#"]},
+  "entities": [
+    {"type": "android", "x": 0, "y": 1, "dir": "E"},
+    {"type": "sphere", "x": 1, "y": 1, "color": "none"},
+    {"type": "sphere", "x": 4, "y": 1, "color": "none"},
+    {"type": "sphere", "x": 5, "y": 1, "color": "none"},
+    {"type": "sphere", "x": 7, "y": 1, "color": "none"},
+    {"type": "receiver", "x": 1, "y": 2, "id": "r1"},
+    {"type": "receiver", "x": 4, "y": 2, "id": "r2"},
+    {"type": "receiver", "x": 5, "y": 2, "id": "r3"},
+    {"type": "receiver", "x": 7, "y": 2, "id": "r4"}
+  ],
+  "goal": {"allActive": ["r1", "r2", "r3", "r4"], "deliverAll": true},
+  "allowedCommands": ["ANDAR", "GIRAR_ESQ", "GIRAR_DIR", "PEGAR", "SOLTAR", "REPETIR", "SE", "REPETIR_ATE"],
+  "memorySlots": 8,
+  "parSlots": 8,
+  "parTicks": 23,
+  "predict": {"enabled": false},
+  "referenceSolution": [{"op": "REPETIR", "n": 7, "body": [{"op": "SE", "cond": "ESFERA_A_FRENTE", "then": ["PEGAR", "ANDAR", "GIRAR_DIR", "SOLTAR", "GIRAR_ESQ"], "else": ["ANDAR"]}]}],
+  "hints": {
+    "pt": ["Agora os receptores estão embaixo, e as esferas aparecem em lugares diferentes.", "Com SE, o mesmo laço serve para casas com e sem esfera.", "Repita: SE houver esfera à frente, pegue, avance e entregue embaixo; SENÃO apenas ande."],
+    "en": ["Now the receivers are below, and the spheres show up in different places.", "With IF, the same loop works for tiles with and without a sphere.", "Repeat: IF there is a sphere ahead, pick it up, step forward and deliver it below; ELSE just walk."]
+  },
+  "story": null
+}

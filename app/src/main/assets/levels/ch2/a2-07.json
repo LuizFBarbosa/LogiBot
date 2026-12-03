@@ -1,0 +1,30 @@
+{
+  "schema": 1,
+  "id": "a2-07",
+  "chapter": 2,
+  "order": 17,
+  "title": {"pt": "Norte e Sul", "en": "North and South"},
+  "teaches": ["functions"],
+  "grid": {"w": 8, "h": 3, "tiles": ["#.###.#.", "........", "###..###"]},
+  "entities": [
+    {"type": "android", "x": 0, "y": 1, "dir": "E"},
+    {"type": "lever", "x": 1, "y": 0, "id": "l1"},
+    {"type": "lever", "x": 5, "y": 0, "id": "l2"},
+    {"type": "lever", "x": 3, "y": 2, "id": "l3"},
+    {"type": "lever", "x": 4, "y": 2, "id": "l4"},
+    {"type": "gate", "x": 7, "y": 0, "id": "g1", "op": "AND", "inputs": ["l1", "l2", "l3", "l4"]},
+    {"type": "lamp", "x": 7, "y": 1, "id": "k1", "input": "g1"}
+  ],
+  "goal": {"allActive": ["k1"]},
+  "allowedCommands": ["ANDAR", "GIRAR_ESQ", "GIRAR_DIR", "PEGAR", "SOLTAR", "ACIONAR", "REPETIR", "F1", "F2"],
+  "memorySlots": 16,
+  "parSlots": 15,
+  "parTicks": 17,
+  "predict": {"enabled": false},
+  "referenceSolution": {"main": ["ANDAR", "F1", {"op": "REPETIR", "n": 2, "body": ["ANDAR"]}, "F2", "ANDAR", "F2", "ANDAR", "F1"], "functions": {"F1": ["GIRAR_ESQ", "ACIONAR", "GIRAR_DIR"], "F2": ["GIRAR_DIR", "ACIONAR", "GIRAR_ESQ"]}},
+  "hints": {
+    "pt": ["Há alavancas dos dois lados do corredor.", "Duas rotinas diferentes: uma para o lado de cima e outra para o de baixo.", "F1 cuida das alavancas de cima e F2 das de baixo; a principal só anda e chama."],
+    "en": ["There are levers on both sides of the corridor.", "Two different routines: one for the upper side and one for the lower side.", "F1 handles the upper levers and F2 the lower ones; the main program only walks and calls."]
+  },
+  "story": null
+}

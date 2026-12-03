@@ -1,0 +1,37 @@
+{
+  "schema": 1,
+  "id": "a2-18",
+  "chapter": 2,
+  "order": 16,
+  "title": {"pt": "Três Válvulas", "en": "Three Valves"},
+  "teaches": ["valve", "loop"],
+  "grid": {"w": 9, "h": 5, "tiles": ["#####.###", ".........", "#...#####", "#########", "#...#####"]},
+  "entities": [
+    {"type": "android", "x": 0, "y": 1, "dir": "E"},
+    {"type": "sphere", "x": 1, "y": 1, "color": "none"},
+    {"type": "valve", "x": 1, "y": 2, "id": "v1"},
+    {"type": "pipe", "id": "p1", "valve": "v1", "path": [[1, 3]]},
+    {"type": "tank", "x": 1, "y": 4, "id": "t1", "pipe": "p1"},
+    {"type": "valve", "x": 2, "y": 2, "id": "v2"},
+    {"type": "pipe", "id": "p2", "valve": "v2", "path": [[2, 3]]},
+    {"type": "tank", "x": 2, "y": 4, "id": "t2", "pipe": "p2"},
+    {"type": "valve", "x": 3, "y": 2, "id": "v3"},
+    {"type": "pipe", "id": "p3", "valve": "v3", "path": [[3, 3]]},
+    {"type": "tank", "x": 3, "y": 4, "id": "t3", "pipe": "p3"},
+    {"type": "gate", "x": 5, "y": 0, "id": "g1", "op": "AND", "inputs": ["t1", "t2", "t3"]},
+    {"type": "door", "x": 6, "y": 1, "id": "d1", "input": "g1"},
+    {"type": "receiver", "x": 8, "y": 1, "id": "r1"}
+  ],
+  "goal": {"allActive": ["r1"]},
+  "allowedCommands": ["ANDAR", "GIRAR_ESQ", "GIRAR_DIR", "PEGAR", "SOLTAR", "ACIONAR", "REPETIR"],
+  "memorySlots": 11,
+  "parSlots": 9,
+  "parTicks": 18,
+  "predict": {"enabled": false},
+  "referenceSolution": ["PEGAR", {"op": "REPETIR", "n": 3, "body": ["ANDAR", "GIRAR_DIR", "ACIONAR", "GIRAR_ESQ"]}, {"op": "REPETIR", "n": 4, "body": ["ANDAR"]}, "SOLTAR"],
+  "hints": {
+    "pt": ["Três válvulas lado a lado, e a porta só abre com os três tanques cheios.", "Abrir uma válvula é sempre o mesmo movimento. Isso pede um laço.", "Uma volta: dar um passo, olhar para a válvula de baixo, abrir e voltar a olhar para a frente."],
+    "en": ["Three valves side by side, and the door only opens with all three tanks full.", "Opening a valve is always the same move. That calls for a loop.", "One round: take a step, face the valve below, open it and face forward again."]
+  },
+  "story": null
+}

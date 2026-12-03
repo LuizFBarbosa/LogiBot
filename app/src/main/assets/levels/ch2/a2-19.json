@@ -1,0 +1,34 @@
+{
+  "schema": 1,
+  "id": "a2-19",
+  "chapter": 2,
+  "order": 18,
+  "title": {"pt": "Ou Exclusivo", "en": "Exclusive Or"},
+  "teaches": ["gate"],
+  "grid": {"w": 9, "h": 3, "tiles": ["#.#.#####", ".........", "####....."]},
+  "entities": [
+    {"type": "android", "x": 0, "y": 1, "dir": "E"},
+    {"type": "sphere", "x": 1, "y": 1, "color": "none"},
+    {"type": "lever", "x": 1, "y": 0, "id": "l1", "on": true},
+    {"type": "lever", "x": 3, "y": 0, "id": "l2", "on": true},
+    {"type": "door", "x": 5, "y": 1, "id": "d1", "input": "l1"},
+    {"type": "receiver", "x": 8, "y": 1, "id": "r1"},
+    {"type": "gate", "x": 4, "y": 2, "id": "g1", "op": "OR", "inputs": ["l1", "l2"]},
+    {"type": "gate", "x": 5, "y": 2, "id": "g2", "op": "AND", "inputs": ["l1", "l2"]},
+    {"type": "gate", "x": 6, "y": 2, "id": "g3", "op": "NOT", "inputs": ["g2"]},
+    {"type": "gate", "x": 7, "y": 2, "id": "g4", "op": "AND", "inputs": ["g1", "g3"]},
+    {"type": "lamp", "x": 8, "y": 2, "id": "k1", "input": "g4"}
+  ],
+  "goal": {"allActive": ["r1", "k1"]},
+  "allowedCommands": ["ANDAR", "GIRAR_ESQ", "GIRAR_DIR", "PEGAR", "SOLTAR", "ACIONAR", "REPETIR"],
+  "memorySlots": 11,
+  "parSlots": 9,
+  "parTicks": 12,
+  "predict": {"enabled": false},
+  "referenceSolution": ["PEGAR", {"op": "REPETIR", "n": 3, "body": ["ANDAR"]}, "GIRAR_ESQ", "ACIONAR", "GIRAR_DIR", {"op": "REPETIR", "n": 4, "body": ["ANDAR"]}, "SOLTAR"],
+  "hints": {
+    "pt": ["A lâmpada só acende com exatamente UMA alavanca ligada, e agora as duas estão ligadas.", "Uma das alavancas também segura a porta aberta. Desligue a outra.", "Mexa só na alavanca que não está ligada à porta, e leve a esfera até o fim."],
+    "en": ["The lamp only lights up with exactly ONE lever on, and right now both are on.", "One of the levers also holds the door open. Turn off the other one.", "Touch only the lever that is not wired to the door, and carry the sphere to the end."]
+  },
+  "story": null
+}

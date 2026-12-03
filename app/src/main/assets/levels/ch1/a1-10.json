@@ -1,0 +1,28 @@
+{
+  "schema": 1,
+  "id": "a1-10",
+  "chapter": 1,
+  "order": 5,
+  "title": {"pt": "Duas Entregas", "en": "Two Deliveries"},
+  "teaches": ["sequence"],
+  "grid": {"w": 5, "h": 4, "tiles": ["##.##", "#...#", "#...#", "##.##"]},
+  "entities": [
+    {"type": "android", "x": 2, "y": 2, "dir": "E"},
+    {"type": "sphere", "x": 3, "y": 2, "color": "none"},
+    {"type": "sphere", "x": 1, "y": 1, "color": "none"},
+    {"type": "receiver", "x": 2, "y": 0, "id": "r1"},
+    {"type": "receiver", "x": 2, "y": 3, "id": "r2"}
+  ],
+  "goal": {"allActive": ["r1", "r2"]},
+  "allowedCommands": ["ANDAR", "GIRAR_ESQ", "GIRAR_DIR", "PEGAR", "SOLTAR"],
+  "memorySlots": 12,
+  "parSlots": 9,
+  "parTicks": 9,
+  "predict": {"enabled": false},
+  "referenceSolution": ["PEGAR", "GIRAR_ESQ", "ANDAR", "SOLTAR", "GIRAR_ESQ", "PEGAR", "GIRAR_ESQ", "ANDAR", "SOLTAR"],
+  "hints": {
+    "pt": ["Duas esferas, dois receptores: uma entrega de cada vez.", "O Android só carrega uma esfera. Entregue a primeira antes de pegar a segunda.", "Depois da primeira entrega, a segunda esfera já está pertinho: basta virar para ela."],
+    "en": ["Two spheres, two receivers: one delivery at a time.", "The Android carries only one sphere. Deliver the first before picking up the second.", "After the first delivery, the second sphere is right next to you: just turn to it."]
+  },
+  "story": null
+}

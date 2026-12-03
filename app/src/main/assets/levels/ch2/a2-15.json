@@ -1,0 +1,31 @@
+{
+  "schema": 1,
+  "id": "a2-15",
+  "chapter": 2,
+  "order": 12,
+  "title": {"pt": "Antes Que Feche", "en": "Before It Closes"},
+  "teaches": ["valve", "gate"],
+  "grid": {"w": 9, "h": 3, "tiles": [".######..", ".........", ".########"]},
+  "entities": [
+    {"type": "android", "x": 0, "y": 1, "dir": "E"},
+    {"type": "valve", "x": 0, "y": 0, "id": "v1", "open": true},
+    {"type": "pipe", "id": "p1", "valve": "v1", "path": [[1, 0], [2, 0], [3, 0], [4, 0], [5, 0], [6, 0]]},
+    {"type": "tank", "x": 7, "y": 0, "id": "t1", "pipe": "p1"},
+    {"type": "gate", "x": 8, "y": 0, "id": "g1", "op": "NOT", "inputs": ["t1"]},
+    {"type": "door", "x": 5, "y": 1, "id": "d1", "input": "g1"},
+    {"type": "sphere", "x": 0, "y": 2, "color": "none"},
+    {"type": "receiver", "x": 8, "y": 1, "id": "r1"}
+  ],
+  "goal": {"allActive": ["r1"]},
+  "allowedCommands": ["ANDAR", "GIRAR_ESQ", "GIRAR_DIR", "PEGAR", "SOLTAR", "ACIONAR", "REPETIR"],
+  "memorySlots": 11,
+  "parSlots": 9,
+  "parTicks": 14,
+  "predict": {"enabled": false},
+  "referenceSolution": ["GIRAR_ESQ", "ACIONAR", "GIRAR_DIR", "GIRAR_DIR", "PEGAR", "GIRAR_ESQ", {"op": "REPETIR", "n": 7, "body": ["ANDAR"]}, "SOLTAR"],
+  "hints": {
+    "pt": ["A válvula já está aberta e, quando o tanque encher, a porta fecha.", "Não dá para buscar a esfera e chegar à porta antes do tanque encher. Dá para impedir que ele encha?", "Feche a válvula logo no começo: o líquido para onde está e a porta continua aberta."],
+    "en": ["The valve is already open and, when the tank fills, the door closes.", "You cannot fetch the sphere and reach the door before the tank fills. Can you stop it from filling?", "Close the valve right at the start: the liquid stops where it is and the door stays open."]
+  },
+  "story": null
+}

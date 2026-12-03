@@ -1,0 +1,31 @@
+{
+  "schema": 1,
+  "id": "a2-20",
+  "chapter": 2,
+  "order": 19,
+  "title": {"pt": "Rotina Completa", "en": "Full Routine"},
+  "teaches": ["functions"],
+  "grid": {"w": 10, "h": 3, "tiles": ["#.#.##.##.", "..........", "##########"]},
+  "entities": [
+    {"type": "android", "x": 0, "y": 1, "dir": "E"},
+    {"type": "sphere", "x": 1, "y": 1, "color": "none"},
+    {"type": "lever", "x": 1, "y": 0, "id": "l1"},
+    {"type": "lever", "x": 3, "y": 0, "id": "l2"},
+    {"type": "lever", "x": 6, "y": 0, "id": "l3"},
+    {"type": "gate", "x": 9, "y": 0, "id": "g1", "op": "AND", "inputs": ["l1", "l2", "l3"]},
+    {"type": "door", "x": 8, "y": 1, "id": "d1", "input": "g1"},
+    {"type": "receiver", "x": 9, "y": 1, "id": "r1"}
+  ],
+  "goal": {"allActive": ["r1"]},
+  "allowedCommands": ["ANDAR", "GIRAR_ESQ", "GIRAR_DIR", "PEGAR", "SOLTAR", "ACIONAR", "REPETIR", "F1"],
+  "memorySlots": 15,
+  "parSlots": 14,
+  "parTicks": 19,
+  "predict": {"enabled": false},
+  "referenceSolution": {"main": ["PEGAR", "F1", "ANDAR", "F1", {"op": "REPETIR", "n": 2, "body": ["ANDAR"]}, "F1", {"op": "REPETIR", "n": 2, "body": ["ANDAR"]}, "SOLTAR"], "functions": {"F1": ["ANDAR", "GIRAR_ESQ", "ACIONAR", "GIRAR_DIR"]}},
+  "hints": {
+    "pt": ["Três alavancas abrem a última porta, mas a distância entre elas muda.", "Guarde em uma função o passo até a alavanca e o acionamento.", "Chame a função em cada alavanca e complete a caminhada entre elas no programa principal."],
+    "en": ["Three levers open the last door, but the distance between them changes.", "Store in a function the step up to the lever and the activation.", "Call the function at each lever and fill in the walk between them in the main program."]
+  },
+  "story": null
+}

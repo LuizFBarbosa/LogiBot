@@ -1,0 +1,58 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Conquistas -->
+    <string name="achievements_title">Conquistas</string>
+    <string name="achievement_locked">bloqueada</string>
+    <string name="ach_primeira_faisca">Primeira Faísca</string>
+    <string name="ach_primeira_faisca_d">Resolva a primeira fase.</string>
+    <string name="ach_tres_estrelas">Três Estrelas</string>
+    <string name="ach_tres_estrelas_d">Resolva uma fase no meta de comandos e de passos.</string>
+    <string name="ach_cinco_perfeitas">Cinco Perfeitas</string>
+    <string name="ach_cinco_perfeitas_d">Tire 3 estrelas em 5 fases.</string>
+    <string name="ach_sem_dicas">Sem Dicas</string>
+    <string name="ach_sem_dicas_d">Conclua um capítulo inteiro sem abrir nenhuma dica.</string>
+    <string name="ach_capitulo_1">Faísca Acesa</string>
+    <string name="ach_capitulo_1_d">Conclua todas as fases do capítulo 1.</string>
+    <string name="ach_capitulo_2">Corrente Ligada</string>
+    <string name="ach_capitulo_2_d">Conclua todas as fases do capítulo 2.</string>
+    <string name="ach_capitulo_3">Memória Desperta</string>
+    <string name="ach_capitulo_3_d">Conclua todas as fases do capítulo 3.</string>
+    <string name="ach_modulo_evoluido">Evolução</string>
+    <string name="ach_modulo_evoluido_d">Faça um módulo da cabeça evoluir (Brilho do capítulo ≥ 60%).</string>
+    <string name="ach_intuicao">Intuição</string>
+    <string name="ach_intuicao_d">Acerte 3 previsões seguidas no Modo Prever.</string>
+    <string name="ach_cerebro_completo">Cérebro de Luz</string>
+    <string name="ach_cerebro_completo_d">Tire 3 estrelas em todas as fases.</string>
+
+    <!-- Mapa de capítulos -->
+    <string name="map_title">Fábrica</string>
+    <string name="map_chapter">Capítulo %1$d · %2$s</string>
+    <string name="map_brilho">Brilho %1$d%%</string>
+    <string name="map_level_locked">%1$s, bloqueada. Conclua a fase anterior.</string>
+    <string name="map_terminals">Registros</string>
+    <string name="map_no_terminals">Nenhum registro ainda. Resolva fases e aumente o Brilho.</string>
+    <string name="map_module_bulb">Módulo: lâmpada</string>
+    <string name="map_module_eyes">Módulo: olhos</string>
+    <string name="map_module_antenna">Módulo: antena</string>
+    <string name="map_module_memory">Módulo: memória</string>
+    <string name="map_module_empathy">Módulo: empatia</string>
+    <string name="map_evolved">evoluído</string>
+    <string name="home_achievements">Conquistas</string>
+
+    <!-- Configurações -->
+    <string name="set_sound">Sons</string>
+    <string name="set_haptics">Vibração</string>
+    <string name="set_speed">Velocidade padrão</string>
+    <string name="set_colorblind">Modo daltônico (símbolos maiores)</string>
+    <string name="set_reduce_motion">Reduzir animações</string>
+    <string name="set_predict">Modo Prever</string>
+    <string name="set_language">Idioma</string>
+    <string name="set_lang_system">Do sistema</string>
+    <string name="set_lang_pt">Português (Brasil)</string>
+    <string name="set_lang_en">English</string>
+    <string name="set_privacy">Privacidade: o LogiBot não coleta dados pessoais e funciona sem internet. O progresso fica só no aparelho (e no backup do Android).</string>
+
+    <!-- Vitória: conquistas -->
+    <string name="victory_achievements">Conquistas desbloqueadas</string>
+    <string name="set_credits_android">O robô Android é reproduzido ou modificado a partir de trabalho criado e compartilhado pelo Google e usado de acordo com os termos da licença Creative Commons 3.0 Attribution.</string>
+</resources>

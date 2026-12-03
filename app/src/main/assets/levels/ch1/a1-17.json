@@ -1,0 +1,28 @@
+{
+  "schema": 1,
+  "id": "a1-17",
+  "chapter": 1,
+  "order": 17,
+  "title": {"pt": "Estacionamento", "en": "Parking"},
+  "teaches": ["sequence"],
+  "grid": {"w": 4, "h": 3, "tiles": ["##.#", "....", "#.##"]},
+  "entities": [
+    {"type": "android", "x": 0, "y": 1, "dir": "E"},
+    {"type": "sphere", "x": 1, "y": 1, "color": "none"},
+    {"type": "sphere", "x": 2, "y": 1, "color": "none"},
+    {"type": "receiver", "x": 2, "y": 0, "id": "r1"},
+    {"type": "receiver", "x": 3, "y": 1, "id": "r2"}
+  ],
+  "goal": {"allActive": ["r1", "r2"]},
+  "allowedCommands": ["ANDAR", "GIRAR_ESQ", "GIRAR_DIR", "PEGAR", "SOLTAR"],
+  "memorySlots": 18,
+  "parSlots": 16,
+  "parTicks": 16,
+  "predict": {"enabled": false},
+  "referenceSolution": ["PEGAR", "ANDAR", "GIRAR_DIR", "SOLTAR", "GIRAR_ESQ", "PEGAR", "ANDAR", "GIRAR_ESQ", "SOLTAR", "GIRAR_ESQ", "ANDAR", "GIRAR_ESQ", "PEGAR", "GIRAR_ESQ", "ANDAR", "SOLTAR"],
+  "hints": {
+    "pt": ["Uma esfera está na frente da outra, e o Android só carrega uma.", "Às vezes é preciso deixar uma esfera de lado por um momento. Procure uma vaga livre.", "Estacione a primeira esfera no nicho de baixo, entregue a segunda e depois volte para buscar a primeira."],
+    "en": ["One sphere is in front of the other, and the Android carries only one.", "Sometimes you must set a sphere aside for a moment. Look for a free spot.", "Park the first sphere in the nook below, deliver the second, then come back for the first."]
+  },
+  "story": null
+}

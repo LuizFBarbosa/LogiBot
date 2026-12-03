@@ -1,0 +1,30 @@
+{
+  "schema": 1,
+  "id": "a2-05",
+  "chapter": 2,
+  "order": 10,
+  "title": {"pt": "Inversor", "en": "Inverter"},
+  "teaches": ["gate"],
+  "grid": {"w": 8, "h": 3, "tiles": ["##.##.##", "........", "######.#"]},
+  "entities": [
+    {"type": "android", "x": 0, "y": 1, "dir": "E"},
+    {"type": "sphere", "x": 1, "y": 1, "color": "none"},
+    {"type": "lamp", "x": 2, "y": 0, "id": "k1", "input": "l1"},
+    {"type": "gate", "x": 5, "y": 0, "id": "g1", "op": "NOT", "inputs": ["l1"]},
+    {"type": "door", "x": 3, "y": 1, "id": "d1", "input": "g1"},
+    {"type": "lever", "x": 6, "y": 2, "id": "l1"},
+    {"type": "receiver", "x": 7, "y": 1, "id": "r1"}
+  ],
+  "goal": {"allActive": ["r1", "k1"]},
+  "allowedCommands": ["ANDAR", "GIRAR_ESQ", "GIRAR_DIR", "PEGAR", "SOLTAR", "ACIONAR", "REPETIR"],
+  "memorySlots": 8,
+  "parSlots": 6,
+  "parTicks": 10,
+  "predict": {"enabled": false},
+  "referenceSolution": ["PEGAR", {"op": "REPETIR", "n": 6, "body": ["ANDAR"]}, "SOLTAR", "GIRAR_DIR", "ACIONAR"],
+  "hints": {
+    "pt": ["A porta está aberta agora, mas a alavanca vai mudar isso.", "NOT inverte o sinal: com a alavanca ligada, a porta fecha.", "Faça a entrega do outro lado da porta antes de mexer na alavanca."],
+    "en": ["The door is open now, but the lever will change that.", "NOT inverts the signal: with the lever on, the door closes.", "Make the delivery past the door before touching the lever."]
+  },
+  "story": null
+}

@@ -1,0 +1,21 @@
+{
+  "schema": 1, "id": "a1-04", "chapter": 1, "order": 7,
+  "title": {"pt": "Corredor Longo", "en": "The Long Corridor"},
+  "teaches": ["loop"],
+  "grid": {"w": 11, "h": 3, "tiles": ["###########", "...........", "###########"]},
+  "entities": [
+    {"type": "android", "x": 0, "y": 1, "dir": "E"},
+    {"type": "sphere", "x": 1, "y": 1, "color": "none"},
+    {"type": "receiver", "x": 10, "y": 1, "id": "r1"}
+  ],
+  "goal": {"allActive": ["r1"]},
+  "allowedCommands": ["ANDAR", "PEGAR", "SOLTAR", "REPETIR"],
+  "memorySlots": 8, "parSlots": 4, "parTicks": 11, "energyBudget": 44,
+  "predict": {"enabled": false},
+  "referenceSolution": ["PEGAR", {"op":"REPETIR","n":9,"body":["ANDAR"]}, "SOLTAR"],
+  "hints": {
+    "pt": ["O corredor é longo. Repetir o mesmo bloco muitas vezes vai estourar sua memória.", "O bloco REPETIR executa o que está dentro dele várias vezes, gastando poucos slots.", "Estrutura: PEGAR, REPETIR ? { ? }, SOLTAR. Conte quantos passos faltam até ficar de frente para o receptor."],
+    "en": ["The corridor is long. Repeating the same block many times will exceed your memory.", "The REPEAT block runs whatever is inside it several times while using few slots.", "Structure: pick up, REPEAT ? { ? }, drop. Count how many steps it takes to face the receiver."]
+  },
+  "story": null
+}

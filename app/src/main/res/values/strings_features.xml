@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Fantasma e comparação (etapa 7) -->
+    <string name="ghost_off">Fantasma desligado</string>
+    <string name="ghost_best">Fantasma: Melhor</string>
+    <string name="ghost_reference">Fantasma: Referência</string>
+    <string name="ghost_label_best">Melhor</string>
+    <string name="ghost_label_reference">Referência</string>
+    <string name="ghost_discarded">A fase foi atualizada e sua melhor solução não funciona mais: o fantasma foi descartado.</string>
+    <string name="compare">Comparar</string>
+    <string name="compare_title">Comparar soluções</string>
+    <string name="compare_current">Atual</string>
+    <string name="compare_best">Melhor</string>
+    <string name="compare_reference">Referência</string>
+    <string name="compare_slots">Comandos: %1$s</string>
+    <string name="compare_ticks">Passos: %1$s</string>
+    <string name="compare_luz">Luz: %1$s</string>
+    <string name="compare_none">—</string>
+    <string name="compare_only_here">só aqui</string>
+    <string name="compare_tick">Passo comum: %1$d</string>
+    <string name="compare_run_first">Execute seu programa para comparar passo a passo.</string>
+    <string name="close">Fechar</string>
+
+    <!-- Dicas, fusíveis e diagnóstico (etapa 9) -->
+    <string name="hint_level">Dica %1$d</string>
+    <string name="hint_locked_2">Liberada depois de 1 tentativa ou 45 segundos.</string>
+    <string name="hint_locked_3">Liberada depois de 2 tentativas.</string>
+    <string name="hint_buy">Usar 1 fusível (você tem %1$d)</string>
+    <string name="hint_no_fuse">Sem fusíveis agora. Eles regeneram 1 a cada 30 minutos (e você ganha 1 ao tirar 3 estrelas).</string>
+    <string name="hint_fuses">Fusíveis: %1$d de 3</string>
+    <string name="diagnosis_title">Diagnóstico</string>
+    <string name="diagnosis_jump">Ver no passo</string>
+
+    <!-- Prever (etapa 10) -->
+    <string name="predict_title">O que vai acontecer?</string>
+    <string name="predict_sphere">Toque no tile onde a esfera vai parar.</string>
+    <string name="predict_terms">Marque o que estará aceso/ativo no fim.</string>
+    <string name="predict_tile">linha %1$d, coluna %2$d</string>
+    <string name="predict_confirm">Confirmar previsão</string>
+    <string name="predict_skip">Pular</string>
+    <string name="predict_watching">Previsão registrada. Veja se acertou!</string>
+    <string name="predict_right">Você previu certo!</string>
+    <string name="predict_wrong">Não foi bem assim.</string>
+    <string name="predict_bonus">+10 Luz de bônus</string>
+    <string name="predict_surprise_passed">A esfera passou pela linha %1$d, coluna %2$d e seguiu em frente.</string>
+    <string name="predict_surprise_settled">A esfera terminou na linha %1$d, coluna %2$d.</string>
+    <string name="predict_surprise_active">%1$s ficou ativo aqui.</string>
+    <string name="predict_surprise_never">%1$s nunca ficou ativo.</string>
+    <string name="predict_surprise_jump">Ver o ponto de surpresa</string>
+
+    <!-- Conquistas (etapa 11) -->
+    <string name="achievement_unlocked">Conquista: %1$s</string>
+</resources>

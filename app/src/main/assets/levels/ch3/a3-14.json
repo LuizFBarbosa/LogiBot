@@ -1,0 +1,28 @@
+{
+  "schema": 1,
+  "id": "a3-14",
+  "chapter": 3,
+  "order": 13,
+  "title": {"pt": "Mãos Ocupadas", "en": "Busy Hands"},
+  "teaches": ["sensor"],
+  "grid": {"w": 5, "h": 7, "tiles": [">>>>v", "v<<<<", ">>>>v", "v<<<<", ">>>>B", "###.#", "###.#"]},
+  "entities": [
+    {"type": "android", "x": 3, "y": 5, "dir": "N"},
+    {"type": "sphere", "x": 2, "y": 4, "color": "none"},
+    {"type": "sphere", "x": 0, "y": 3, "color": "none"},
+    {"type": "sphere", "x": 0, "y": 0, "color": "none"},
+    {"type": "receiver", "x": 3, "y": 6, "id": "r1"}
+  ],
+  "goal": {"allActive": ["r1"], "deliverAll": true},
+  "allowedCommands": ["ANDAR", "GIRAR_ESQ", "GIRAR_DIR", "PEGAR", "SOLTAR", "REPETIR", "SE", "REPETIR_ATE"],
+  "memorySlots": 9,
+  "parSlots": 9,
+  "parTicks": 30,
+  "predict": {"enabled": false},
+  "referenceSolution": [{"op": "REPETIR", "n": 6, "body": [{"op": "SE", "cond": "PILHA_VAZIA", "then": [{"op": "REPETIR_ATE", "cond": "ESFERA_A_FRENTE", "body": ["GIRAR_DIR", "GIRAR_ESQ"]}, "PEGAR"], "else": ["SOLTAR"]}, "GIRAR_DIR", "GIRAR_DIR"]}],
+  "hints": {
+    "pt": ["Três esferas chegam pelo trilho, cada uma num momento diferente.", "PILHA_VAZIA diz se as mãos do Android estão vazias. Com ele, uma volta pode pegar e a seguinte entregar.", "Repita: SE as mãos estiverem vazias, espere uma esfera e pegue; SENÃO entregue; e sempre dê meia-volta."],
+    "en": ["Three spheres arrive on the rail, each at a different moment.", "PILHA_VAZIA tells whether the Android's hands are empty. With it, one round can pick up and the next deliver.", "Repeat: IF the hands are empty, wait for a sphere and pick it up; ELSE deliver; and always turn around."]
+  },
+  "story": null
+}

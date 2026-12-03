@@ -1,0 +1,21 @@
+{
+  "schema": 1, "id": "a1-02", "chapter": 1, "order": 2,
+  "title": {"pt": "A Primeira Curva", "en": "The First Turn"},
+  "teaches": ["turn"],
+  "grid": {"w": 5, "h": 5, "tiles": ["#####", "#...#", "###.#", "###.#", "#####"]},
+  "entities": [
+    {"type": "android", "x": 1, "y": 1, "dir": "E"},
+    {"type": "sphere", "x": 2, "y": 1, "color": "none"},
+    {"type": "receiver", "x": 3, "y": 3, "id": "r1"}
+  ],
+  "goal": {"allActive": ["r1"]},
+  "allowedCommands": ["ANDAR", "GIRAR_ESQ", "GIRAR_DIR", "PEGAR", "SOLTAR"],
+  "memorySlots": 9, "parSlots": 6, "parTicks": 6, "energyBudget": 30,
+  "predict": {"enabled": false},
+  "referenceSolution": ["PEGAR","ANDAR","ANDAR","GIRAR_DIR","ANDAR","SOLTAR"],
+  "hints": {
+    "pt": ["O corredor dobra para baixo. O Android vai precisar mudar de direção.", "GIRAR muda para onde o Android olha; ANDAR sempre vai na direção em que ele olha.", "Estrutura: PEGAR, andar até a quina, virar, andar até ficar de frente para o receptor, SOLTAR. Conte os tiles com cuidado."],
+    "en": ["The corridor bends downward. The Android will need to change direction.", "TURN changes where the Android faces; WALK always moves in the direction it faces.", "Structure: pick up, walk to the corner, turn, walk until you face the receiver, then drop. Count the tiles carefully."]
+  },
+  "story": null
+}

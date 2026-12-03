@@ -1,0 +1,32 @@
+{
+  "schema": 1,
+  "id": "a2-14",
+  "chapter": 2,
+  "order": 11,
+  "title": {"pt": "Lógica Pura", "en": "Pure Logic"},
+  "teaches": ["gate"],
+  "grid": {"w": 7, "h": 3, "tiles": ["#.#.#..", ".......", "#.#.#.."]},
+  "entities": [
+    {"type": "android", "x": 0, "y": 1, "dir": "E"},
+    {"type": "lever", "x": 1, "y": 0, "id": "l1"},
+    {"type": "lever", "x": 3, "y": 0, "id": "l2", "on": true},
+    {"type": "lever", "x": 5, "y": 0, "id": "l3", "on": true},
+    {"type": "gate", "x": 1, "y": 2, "id": "g1", "op": "NOT", "inputs": ["l2"]},
+    {"type": "gate", "x": 3, "y": 2, "id": "g2", "op": "AND", "inputs": ["l1", "g1"]},
+    {"type": "gate", "x": 5, "y": 2, "id": "g3", "op": "OR", "inputs": ["l2", "l3"]},
+    {"type": "lamp", "x": 6, "y": 0, "id": "k1", "input": "g2"},
+    {"type": "lamp", "x": 6, "y": 2, "id": "k2", "input": "g3"}
+  ],
+  "goal": {"allActive": ["k1", "k2"]},
+  "allowedCommands": ["ANDAR", "GIRAR_ESQ", "GIRAR_DIR", "PEGAR", "SOLTAR", "ACIONAR", "REPETIR"],
+  "memorySlots": 10,
+  "parSlots": 6,
+  "parTicks": 10,
+  "predict": {"enabled": true, "mode": "receiversActive"},
+  "referenceSolution": [{"op": "REPETIR", "n": 2, "body": ["ANDAR", "GIRAR_ESQ", "ACIONAR", "GIRAR_DIR", "ANDAR"]}],
+  "hints": {
+    "pt": ["Antes de acionar qualquer coisa, leia os fios: quais alavancas já estão ligadas?", "NOT inverte, AND exige tudo ligado, OR basta um. Uma alavanca a mais pode apagar uma lâmpada.", "Ligue a primeira alavanca, desligue a segunda e não mexa na terceira."],
+    "en": ["Before activating anything, read the wires: which levers are already on?", "NOT inverts, AND needs everything on, OR needs just one. One lever too many can turn a lamp off.", "Turn the first lever on, turn the second off and leave the third alone."]
+  },
+  "story": null
+}

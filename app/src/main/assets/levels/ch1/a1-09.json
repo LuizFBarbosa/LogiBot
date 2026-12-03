@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "id": "a1-09",
+  "chapter": 1,
+  "order": 3,
+  "title": {"pt": "Meia-Volta", "en": "About Face"},
+  "teaches": ["turn"],
+  "grid": {"w": 7, "h": 3, "tiles": ["#######", ".......", "#######"]},
+  "entities": [
+    {"type": "android", "x": 3, "y": 1, "dir": "E"},
+    {"type": "sphere", "x": 5, "y": 1, "color": "none"},
+    {"type": "receiver", "x": 0, "y": 1, "id": "r1"}
+  ],
+  "goal": {"allActive": ["r1"]},
+  "allowedCommands": ["ANDAR", "GIRAR_ESQ", "GIRAR_DIR", "PEGAR", "SOLTAR"],
+  "memorySlots": 10,
+  "parSlots": 8,
+  "parTicks": 8,
+  "predict": {"enabled": false},
+  "referenceSolution": ["ANDAR", "PEGAR", "GIRAR_DIR", "GIRAR_DIR", "ANDAR", "ANDAR", "ANDAR", "SOLTAR"],
+  "hints": {
+    "pt": ["A esfera está de um lado e o receptor do outro.", "Dois giros seguidos deixam o Android de costas para onde estava olhando.", "Pegue a esfera, dê meia-volta e caminhe até ficar de frente para o receptor."],
+    "en": ["The sphere is on one side and the receiver on the other.", "Two turns in a row leave the Android facing the opposite way.", "Pick up the sphere, turn around and walk until you face the receiver."]
+  },
+  "story": null
+}

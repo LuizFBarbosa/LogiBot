@@ -1,0 +1,30 @@
+{
+  "schema": 1,
+  "id": "a2-13",
+  "chapter": 2,
+  "order": 9,
+  "title": {"pt": "Pressa", "en": "Hurry"},
+  "teaches": ["valve"],
+  "grid": {"w": 9, "h": 3, "tiles": [".#######.", ".........", "#.#######"]},
+  "entities": [
+    {"type": "android", "x": 0, "y": 1, "dir": "N"},
+    {"type": "valve", "x": 0, "y": 0, "id": "v1"},
+    {"type": "pipe", "id": "p1", "valve": "v1", "path": [[1, 0], [2, 0], [3, 0], [4, 0], [5, 0], [6, 0], [7, 0]]},
+    {"type": "tank", "x": 8, "y": 0, "id": "t1", "pipe": "p1"},
+    {"type": "door", "x": 5, "y": 1, "id": "d1", "input": "t1"},
+    {"type": "sphere", "x": 1, "y": 2, "color": "none"},
+    {"type": "receiver", "x": 8, "y": 1, "id": "r1"}
+  ],
+  "goal": {"allActive": ["r1"]},
+  "allowedCommands": ["ANDAR", "GIRAR_ESQ", "GIRAR_DIR", "PEGAR", "SOLTAR", "ACIONAR", "REPETIR"],
+  "memorySlots": 11,
+  "parSlots": 9,
+  "parTicks": 13,
+  "predict": {"enabled": false},
+  "referenceSolution": ["ACIONAR", "GIRAR_DIR", "ANDAR", "GIRAR_DIR", "PEGAR", "GIRAR_ESQ", {"op": "REPETIR", "n": 6, "body": ["ANDAR"]}, "SOLTAR"],
+  "hints": {
+    "pt": ["O tanque demora para encher, e a porta só abre com ele cheio.", "Enquanto o líquido corre pelo cano, o Android pode fazer outras coisas.", "Abra a válvula logo no começo e só depois vá buscar a esfera."],
+    "en": ["The tank takes a while to fill, and the door only opens when it is full.", "While the liquid runs through the pipe, the Android can do other things.", "Open the valve right at the start and only then go get the sphere."]
+  },
+  "story": null
+}

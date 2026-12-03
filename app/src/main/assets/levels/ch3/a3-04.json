@@ -1,0 +1,33 @@
+{
+  "schema": 1,
+  "id": "a3-04",
+  "chapter": 3,
+  "order": 7,
+  "title": {"pt": "Três Cores", "en": "Three Colors"},
+  "teaches": ["conditional", "color"],
+  "grid": {"w": 5, "h": 7, "tiles": ["##v##", "##v##", "##v##", "##v##", "##v##", "#...#", "##.##"]},
+  "entities": [
+    {"type": "android", "x": 2, "y": 5, "dir": "N"},
+    {"type": "sphere", "x": 2, "y": 0, "color": "blue"},
+    {"type": "sphere", "x": 2, "y": 1, "color": "green"},
+    {"type": "sphere", "x": 2, "y": 2, "color": "blue"},
+    {"type": "sphere", "x": 2, "y": 3, "color": "red"},
+    {"type": "sphere", "x": 2, "y": 4, "color": "green"},
+    {"type": "receiver", "x": 1, "y": 5, "id": "rv", "color": "red"},
+    {"type": "receiver", "x": 3, "y": 5, "id": "ra", "color": "blue"},
+    {"type": "receiver", "x": 2, "y": 6, "id": "rg", "color": "green"}
+  ],
+  "goal": {"allActive": ["rv", "ra", "rg"], "deliverAll": true},
+  "allowedCommands": ["ANDAR", "GIRAR_ESQ", "GIRAR_DIR", "PEGAR", "SOLTAR", "REPETIR", "SE", "REPETIR_ATE"],
+  "memorySlots": 11,
+  "parSlots": 10,
+  "parTicks": 25,
+  "energyBudget": 90,
+  "predict": {"enabled": false},
+  "referenceSolution": [{"op": "REPETIR", "n": 5, "body": [{"op": "REPETIR_ATE", "cond": "ESFERA_A_FRENTE", "body": ["GIRAR_DIR"]}, "PEGAR", {"op": "SE", "cond": "COR_AZUL", "then": ["GIRAR_DIR"], "else": ["GIRAR_ESQ"]}, {"op": "SE", "cond": "COR_VERDE", "then": ["GIRAR_ESQ"]}, "SOLTAR"]}],
+  "hints": {
+    "pt": ["Agora são três cores e três receptores, e a memória é apertada.", "Dois SE seguidos podem somar giros: um decide o lado, o outro completa a volta.", "Comece cada volta girando até ver a fila; pegue; vire pela cor; vire de novo se for verde; entregue."],
+    "en": ["Now there are three colors and three receivers, and memory is tight.", "Two IFs in a row can add up turns: one picks the side, the other completes the turn.", "Start each round turning until you see the queue; pick up; turn by color; turn again if green; deliver."]
+  },
+  "story": null
+}

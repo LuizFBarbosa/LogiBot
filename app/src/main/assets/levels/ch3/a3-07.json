@@ -1,0 +1,32 @@
+{
+  "schema": 1,
+  "id": "a3-07",
+  "chapter": 3,
+  "order": 10,
+  "title": {"pt": "Coletor", "en": "Collector"},
+  "teaches": ["conditional"],
+  "grid": {"w": 10, "h": 3, "tiles": ["##..##.#.#", "..........", "##########"]},
+  "entities": [
+    {"type": "android", "x": 0, "y": 1, "dir": "E"},
+    {"type": "sphere", "x": 2, "y": 1, "color": "none"},
+    {"type": "sphere", "x": 3, "y": 1, "color": "none"},
+    {"type": "sphere", "x": 6, "y": 1, "color": "none"},
+    {"type": "sphere", "x": 8, "y": 1, "color": "none"},
+    {"type": "receiver", "x": 2, "y": 0, "id": "r1"},
+    {"type": "receiver", "x": 3, "y": 0, "id": "r2"},
+    {"type": "receiver", "x": 6, "y": 0, "id": "r3"},
+    {"type": "receiver", "x": 8, "y": 0, "id": "r4"}
+  ],
+  "goal": {"allActive": ["r1", "r2", "r3", "r4"], "deliverAll": true},
+  "allowedCommands": ["ANDAR", "GIRAR_ESQ", "GIRAR_DIR", "PEGAR", "SOLTAR", "REPETIR", "SE", "REPETIR_ATE"],
+  "memorySlots": 10,
+  "parSlots": 8,
+  "parTicks": 25,
+  "predict": {"enabled": false},
+  "referenceSolution": [{"op": "REPETIR", "n": 9, "body": [{"op": "SE", "cond": "ESFERA_A_FRENTE", "then": ["PEGAR", "ANDAR", "GIRAR_ESQ", "SOLTAR", "GIRAR_DIR"], "else": ["ANDAR"]}]}],
+  "hints": {
+    "pt": ["Cada esfera vai para o receptor logo acima do lugar onde ela está.", "ESFERA_À_FRENTE diz se há uma esfera no tile à frente. Com SE, o mesmo laço serve para tiles com e sem esfera.", "Repita: SE houver esfera à frente, pegue, avance e entregue em cima; SENÃO apenas ande."],
+    "en": ["Each sphere goes to the receiver right above where it lies.", "ESFERA_A_FRENTE tells whether there is a sphere on the tile ahead. With IF, the same loop works for tiles with and without a sphere.", "Repeat: IF there is a sphere ahead, pick it up, step forward and deliver it up; ELSE just walk."]
+  },
+  "story": null
+}

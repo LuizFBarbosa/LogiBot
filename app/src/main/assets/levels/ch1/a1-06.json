@@ -1,0 +1,23 @@
+{
+  "schema": 1, "id": "a1-06", "chapter": 1, "order": 11,
+  "title": {"pt": "Vai e Volta", "en": "There and Back"},
+  "teaches": ["loop"],
+  "grid": {"w": 11, "h": 3, "tiles": ["###########", "...........", "###########"]},
+  "entities": [
+    {"type": "android", "x": 5, "y": 1, "dir": "E"},
+    {"type": "sphere", "x": 6, "y": 1, "color": "none"},
+    {"type": "sphere", "x": 4, "y": 1, "color": "none"},
+    {"type": "receiver", "x": 0, "y": 1, "id": "r1"},
+    {"type": "receiver", "x": 10, "y": 1, "id": "r2"}
+  ],
+  "goal": {"allActive": ["r1", "r2"]},
+  "allowedCommands": ["ANDAR", "GIRAR_ESQ", "GIRAR_DIR", "PEGAR", "SOLTAR", "REPETIR"],
+  "memorySlots": 12, "parSlots": 9, "parTicks": 24, "energyBudget": 96,
+  "predict": {"enabled": false},
+  "referenceSolution": [{"op":"REPETIR","n":2,"body":["PEGAR",{"op":"REPETIR","n":4,"body":["ANDAR"]},"SOLTAR","GIRAR_DIR","GIRAR_DIR",{"op":"REPETIR","n":4,"body":["ANDAR"]}]}],
+  "hints": {
+    "pt": ["Há duas esferas e dois receptores, e o Android carrega uma de cada vez.", "Observe a simetria: o que você faz para um lado, repita para o outro depois de dar meia-volta.", "Dá para resolver com um único REPETIR 2 { ... } contendo laços menores. Estrutura: REPETIR 2 { PEGAR, REPETIR ? { ? }, SOLTAR, ?, ?, REPETIR ? { ? } }."],
+    "en": ["There are two spheres and two receivers, and the Android carries one at a time.", "Notice the symmetry: whatever you do on one side, repeat on the other after turning around.", "You can solve it with a single REPEAT 2 { ... } holding smaller loops. Structure: REPEAT 2 { pick up, REPEAT ? { ? }, drop, ?, ?, REPEAT ? { ? } }."]
+  },
+  "story": null
+}

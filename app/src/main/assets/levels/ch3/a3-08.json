@@ -1,0 +1,32 @@
+{
+  "schema": 1,
+  "id": "a3-08",
+  "chapter": 3,
+  "order": 14,
+  "title": {"pt": "A Mente", "en": "The Mind"},
+  "teaches": ["conditional", "color"],
+  "grid": {"w": 9, "h": 3, "tiles": ["#.##.####", ".........", "###.###.#"]},
+  "entities": [
+    {"type": "android", "x": 0, "y": 1, "dir": "E"},
+    {"type": "sphere", "x": 1, "y": 1, "color": "red"},
+    {"type": "sphere", "x": 3, "y": 1, "color": "blue"},
+    {"type": "sphere", "x": 4, "y": 1, "color": "red"},
+    {"type": "sphere", "x": 7, "y": 1, "color": "blue"},
+    {"type": "receiver", "x": 1, "y": 0, "id": "r1", "color": "red"},
+    {"type": "receiver", "x": 3, "y": 2, "id": "r2", "color": "blue"},
+    {"type": "receiver", "x": 4, "y": 0, "id": "r3", "color": "red"},
+    {"type": "receiver", "x": 7, "y": 2, "id": "r4", "color": "blue"}
+  ],
+  "goal": {"allActive": ["r1", "r2", "r3", "r4"], "deliverAll": true},
+  "allowedCommands": ["ANDAR", "GIRAR_ESQ", "GIRAR_DIR", "PEGAR", "SOLTAR", "REPETIR", "SE", "REPETIR_ATE"],
+  "memorySlots": 12,
+  "parSlots": 12,
+  "parTicks": 24,
+  "predict": {"enabled": false},
+  "referenceSolution": [{"op": "REPETIR", "n": 8, "body": [{"op": "SE", "cond": "ESFERA_A_FRENTE", "then": ["PEGAR", "ANDAR", {"op": "SE", "cond": "COR_VERMELHO", "then": ["GIRAR_ESQ", "SOLTAR", "GIRAR_DIR"], "else": ["GIRAR_DIR", "SOLTAR", "GIRAR_ESQ"]}], "else": ["ANDAR"]}]}],
+  "hints": {
+    "pt": ["Tudo o que você aprendeu cabe aqui, se a memória for bem usada.", "Um SE dentro de outro: primeiro veja se há esfera; depois, a cor dela.", "Repita: SE houver esfera à frente, pegue e avance; então SE for vermelha entregue em cima, SENÃO embaixo; SENÃO apenas ande."],
+    "en": ["Everything you learned fits here, if memory is used well.", "An IF inside another: first check for a sphere; then its color.", "Repeat: IF there is a sphere ahead, pick it up and step forward; then IF it is red deliver up, ELSE down; ELSE just walk."]
+  },
+  "story": null
+}

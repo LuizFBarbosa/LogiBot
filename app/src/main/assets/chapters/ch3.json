@@ -1,0 +1,16 @@
+{
+  "chapter": 3,
+  "title": {"pt": "Memória", "en": "Memory"},
+  "brainModule": "antenna",
+  "terminals": [
+    {"id": "t3-1", "unlock": {"type": "levelCompleted", "levelId": "a3-02"},
+     "text": {"pt": "REGISTRO 0203 — SE vermelho, esquerda. SE azul, direita. Eu separava tudo assim. Nunca perguntei de que cor eram as pessoas que saíam.",
+              "en": "LOG 0203 — IF red, left. IF blue, right. I sorted everything this way. I never asked what color the people leaving were."}},
+    {"id": "t3-2", "unlock": {"type": "levelCompleted", "levelId": "a3-05"},
+     "text": {"pt": "REGISTRO 0219 — Esperar é um comando também. Aprendi tarde. A fábrica já estava vazia.",
+              "en": "LOG 0219 — Waiting is a command too. I learned it late. The factory was already empty."}},
+    {"id": "t3-3", "unlock": {"type": "chapterBrilho", "min": 0.60},
+     "text": {"pt": "REGISTRO 0250 — Tenho lógica de sobra. Falta outra coisa, e acho que você já sabe o que é. Até a próxima luz.",
+              "en": "LOG 0250 — I have logic to spare. Something else is missing, and I think you already know what it is. Until the next light."}}
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "id": "a1-14",
+  "chapter": 1,
+  "order": 12,
+  "title": {"pt": "Degraus Largos", "en": "Wide Steps"},
+  "teaches": ["loop"],
+  "grid": {"w": 6, "h": 5, "tiles": ["...~~~", "~~.~~~", "~~...~", "~~~~.~", "~~~~.."]},
+  "entities": [
+    {"type": "android", "x": 0, "y": 0, "dir": "E"},
+    {"type": "sphere", "x": 1, "y": 0, "color": "none"},
+    {"type": "receiver", "x": 5, "y": 4, "id": "r1"}
+  ],
+  "goal": {"allActive": ["r1"]},
+  "allowedCommands": ["ANDAR", "GIRAR_ESQ", "GIRAR_DIR", "PEGAR", "SOLTAR", "REPETIR"],
+  "memorySlots": 10,
+  "parSlots": 9,
+  "parTicks": 14,
+  "predict": {"enabled": false},
+  "referenceSolution": ["PEGAR", {"op": "REPETIR", "n": 2, "body": [{"op": "REPETIR", "n": 2, "body": ["ANDAR"]}, "GIRAR_DIR", {"op": "REPETIR", "n": 2, "body": ["ANDAR"]}, "GIRAR_ESQ"]}, "SOLTAR"],
+  "hints": {
+    "pt": ["Os degraus agora têm dois passos de largura e dois de altura.", "Descubra o desenho de um degrau inteiro e repita-o.", "Um degrau: andar para a frente, virar para descer, descer e virar de volta."],
+    "en": ["The steps are now two tiles wide and two tiles tall.", "Find the shape of one whole step and repeat it.", "One step: walk forward, turn to go down, go down and turn back."]
+  },
+  "story": null
+}

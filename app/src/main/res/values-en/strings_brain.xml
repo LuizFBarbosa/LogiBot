@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Top panel (visual 2.0) -->
+    <string name="hud_commands">Commands</string>
+    <string name="hud_steps">Steps</string>
+    <string name="hud_goal">Goal</string>
+    <string name="hud_target">⭐ target %1$d</string>
+    <string name="hud_goal_done">done!</string>
+    <string name="hud_goal_todo">to do</string>
+    <string name="hud_commands_cd">Commands: %1$d of %2$d. Target for 3 stars: %3$d</string>
+    <string name="hud_steps_cd">Steps: %1$s (≈ = planned before running). Target: %2$d</string>
+    <string name="hud_goal_cd">Goal: %1$d of %2$d</string>
+    <string name="hud_head_lit">Android head lit: goal complete</string>
+    <string name="hud_head_off">Android head off: goal not complete yet</string>
+    <string name="hud_memory">Memory</string>
+    <string name="hud_battery">Battery</string>
+    <string name="hud_brilho">Glow</string>
+    <string name="hud_memory_cd">Memory: %1$d of %2$d commands, target %3$d. %4$s</string>
+    <string name="hud_battery_cd">Battery: %1$d percent</string>
+    <string name="hud_brilho_cd">Glow: %1$d of %2$d goal receivers</string>
+    <string name="zone_optimal">optimal</string>
+    <string name="zone_above_par">above par</string>
+    <string name="zone_blocked">memory full</string>
+    <string name="brain_cd">Light Brain. Chapter module at %1$d percent glow. %2$s</string>
+    <string name="brain_mood_max">Maximum Light!</string>
+    <string name="brain_mood_above">Above par.</string>
+
+    <string name="victory_title">Level solved!</string>
+    <string name="victory_stars_cd">%1$d of 3 stars</string>
+    <string name="victory_luz">Light %1$d</string>
+    <string name="victory_new_best">New record!</string>
+    <string name="victory_previous_best">Previous record: %1$d</string>
+    <string name="victory_best_kept">Your record stands: %1$d</string>
+    <string name="victory_slots">Commands: %1$d (target %2$d)</string>
+    <string name="victory_ticks">Steps: %1$d (target %2$d)</string>
+    <string name="victory_tip_slots">You can use fewer blocks: try to reach the command target.</string>
+    <string name="victory_tip_ticks">Same commands, fewer steps: there is a shorter route.</string>
+    <string name="victory_perfect">Perfect solution: command and step target.</string>
+    <string name="victory_chapter_brilho">Chapter %1$d glow: %2$d%% → %3$d%%</string>
+    <string name="victory_evolved">The head module evolved!</string>
+    <string name="victory_terminal">New log unlocked</string>
+    <string name="victory_next">Next level</string>
+    <string name="victory_improve">Improve</string>
+    <string name="victory_levels">Levels</string>
+
+    <string name="home_total_luz">Total Light: %1$d</string>
+    <string name="level_progress_cd">%1$d of 3 stars, best Light %2$d</string>
+    <string name="level_not_done">not solved</string>
+</resources>

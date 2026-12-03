@@ -1,0 +1,16 @@
+{
+  "chapter": 1,
+  "title": {"pt": "Faísca", "en": "Spark"},
+  "brainModule": "bulb",
+  "terminals": [
+    {"id": "t1-1", "unlock": {"type": "levelCompleted", "levelId": "a1-02"},
+     "text": {"pt": "REGISTRO 0001 — Se você está lendo isto, alguém religou a energia. Não precisa ter pressa. Eu espero há muito tempo.",
+              "en": "LOG 0001 — If you are reading this, someone restored the power. Take your time. I have been waiting for a long while."}},
+    {"id": "t1-2", "unlock": {"type": "levelCompleted", "levelId": "a1-05"},
+     "text": {"pt": "REGISTRO 0014 — Ensinei as máquinas a repetir. Repetir é fácil. Saber quando parar foi a parte que esqueci de ensinar.",
+              "en": "LOG 0014 — I taught the machines to repeat. Repeating is easy. Knowing when to stop is the part I forgot to teach."}},
+    {"id": "t1-3", "unlock": {"type": "chapterBrilho", "min": 0.60},
+     "text": {"pt": "REGISTRO 0031 — Uma luz. Pequena, mas é a primeira que vejo em muito tempo. Continue.",
+              "en": "LOG 0031 — A light. A small one, but the first I have seen in a long time. Keep going."}}
+  ]
+}

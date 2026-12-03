@@ -1,0 +1,28 @@
+{
+  "schema": 1,
+  "id": "a1-18",
+  "chapter": 1,
+  "order": 18,
+  "title": {"pt": "Pente Largo", "en": "Wide Comb"},
+  "teaches": ["loop"],
+  "grid": {"w": 9, "h": 3, "tiles": ["#.###.###", ".........", "#########"]},
+  "entities": [
+    {"type": "android", "x": 0, "y": 1, "dir": "E"},
+    {"type": "sphere", "x": 1, "y": 1, "color": "none"},
+    {"type": "sphere", "x": 5, "y": 1, "color": "none"},
+    {"type": "receiver", "x": 1, "y": 0, "id": "r1"},
+    {"type": "receiver", "x": 5, "y": 0, "id": "r2"}
+  ],
+  "goal": {"allActive": ["r1", "r2"]},
+  "allowedCommands": ["ANDAR", "GIRAR_ESQ", "GIRAR_DIR", "PEGAR", "SOLTAR", "REPETIR"],
+  "memorySlots": 9,
+  "parSlots": 8,
+  "parTicks": 16,
+  "predict": {"enabled": false},
+  "referenceSolution": [{"op": "REPETIR", "n": 2, "body": ["PEGAR", "ANDAR", "GIRAR_ESQ", "SOLTAR", "GIRAR_DIR", {"op": "REPETIR", "n": 3, "body": ["ANDAR"]}]}],
+  "hints": {
+    "pt": ["Parecido com o Pente, mas as esferas estão mais longe uma da outra.", "Um REPETIR dentro de outro economiza memória quando há passos repetidos dentro da volta.", "Na volta do laço, a caminhada até a próxima esfera também pode ser um laço."],
+    "en": ["Like the Comb, but the spheres are farther apart.", "A REPEAT inside another saves memory when a round has repeated steps.", "Inside the loop, the walk to the next sphere can be a loop too."]
+  },
+  "story": null
+}

@@ -1,0 +1,30 @@
+{
+  "schema": 1,
+  "id": "a2-03",
+  "chapter": 2,
+  "order": 6,
+  "title": {"pt": "Água Encanada", "en": "Running Water"},
+  "teaches": ["valve"],
+  "grid": {"w": 8, "h": 3, "tiles": ["#.#####.", "........", "########"]},
+  "entities": [
+    {"type": "android", "x": 0, "y": 1, "dir": "E"},
+    {"type": "sphere", "x": 1, "y": 1, "color": "none"},
+    {"type": "valve", "x": 1, "y": 0, "id": "v1"},
+    {"type": "pipe", "id": "p1", "valve": "v1", "path": [[2, 0], [3, 0], [4, 0], [5, 0], [6, 0]]},
+    {"type": "tank", "x": 7, "y": 0, "id": "t1", "pipe": "p1"},
+    {"type": "door", "x": 4, "y": 1, "id": "d1", "input": "t1"},
+    {"type": "receiver", "x": 7, "y": 1, "id": "r1"}
+  ],
+  "goal": {"allActive": ["r1"]},
+  "allowedCommands": ["ANDAR", "GIRAR_ESQ", "GIRAR_DIR", "PEGAR", "SOLTAR", "ACIONAR", "REPETIR"],
+  "memorySlots": 11,
+  "parSlots": 9,
+  "parTicks": 13,
+  "predict": {"enabled": false},
+  "referenceSolution": ["PEGAR", "ANDAR", "GIRAR_ESQ", {"op": "REPETIR", "n": 3, "body": ["ACIONAR"]}, "GIRAR_DIR", {"op": "REPETIR", "n": 5, "body": ["ANDAR"]}, "SOLTAR"],
+  "hints": {
+    "pt": ["O líquido leva tempo para encher o cano.", "A porta só abre com o tanque cheio, e o líquido avança uma célula por tick.", "Abra a válvula cedo; se chegar à porta antes do tanque encher, espere girando."],
+    "en": ["The liquid takes time to fill the pipe.", "The door only opens when the tank is full, and the liquid moves one cell per tick.", "Open the valve early; if you reach the door before the tank fills, wait by turning."]
+  },
+  "story": null
+}

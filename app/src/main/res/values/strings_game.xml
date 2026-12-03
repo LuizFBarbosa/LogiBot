@@ -1,0 +1,153 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Idioma dos nomes de comando exibidos nos blocos (CommandType.displayName). -->
+    <string name="lang_code">pt</string>
+
+    <!-- Tabuleiro (TalkBack) -->
+    <string name="board_robot">Android na linha %1$d, coluna %2$d, olhando para %3$s</string>
+    <string name="board_carrying">, carregando uma esfera</string>
+    <string name="board_receivers">Receptores ativos: %1$d de %2$d.</string>
+    <string name="dir_n">Norte</string>
+    <string name="dir_e">Leste</string>
+    <string name="dir_s">Sul</string>
+    <string name="dir_w">Oeste</string>
+
+    <!-- Comandos -->
+    <string name="cmd_andar">Andar</string>
+    <string name="cmd_girar_esq">Girar à esquerda</string>
+    <string name="cmd_girar_dir">Girar à direita</string>
+    <string name="cmd_pegar">Pegar</string>
+    <string name="cmd_soltar">Soltar</string>
+    <string name="cmd_acionar">Acionar</string>
+    <string name="cmd_repetir">Repetir %1$d vezes</string>
+    <string name="cmd_repetir_ate">Repetir até %1$s</string>
+    <string name="cmd_se">Se %1$s</string>
+    <string name="cmd_call">Chamar função %1$d</string>
+
+    <!-- Controles -->
+    <string name="ctrl_run">Executar</string>
+    <string name="ctrl_pause">Pausar</string>
+    <string name="ctrl_step">Próximo passo</string>
+    <string name="ctrl_step_back">Passo anterior</string>
+    <string name="ctrl_restart">Reiniciar</string>
+    <string name="ctrl_speed">Velocidade %1$s</string>
+    <string name="ctrl_hint">Dica</string>
+    <string name="ctrl_inspector">Inspetor</string>
+    <string name="ctrl_to_start">Ir para o início</string>
+    <string name="ctrl_to_end">Ir para o fim</string>
+    <string name="ctrl_remove_last">Apagar o bloco antes do cursor</string>
+    <string name="ctrl_clear">Limpar programa</string>
+    <string name="ctrl_load_reference">Carregar referência (debug)</string>
+    <string name="speed_0_5">0,5x</string>
+    <string name="speed_1">1x</string>
+    <string name="speed_2">2x</string>
+    <string name="speed_4">4x</string>
+
+    <!-- Linha do tempo -->
+    <string name="timeline_label">Linha do tempo</string>
+    <string name="timeline_state">Passo %1$d de %2$d</string>
+    <string name="timeline_disabled">Execute o programa para usar a linha do tempo.</string>
+    <string name="timeline_next_event">Próximo evento</string>
+    <string name="timeline_prev_event">Evento anterior</string>
+    <string name="marker_picked">Esfera pega no passo %1$d</string>
+    <string name="marker_receiver">Receptor ativado no passo %1$d</string>
+    <string name="marker_valve">Válvula acionada no passo %1$d</string>
+    <string name="marker_failure">Falha no passo %1$d</string>
+    <string name="marker_goal">Objetivo concluído no passo %1$d</string>
+    <string name="marker_surprise">Ponto de surpresa no passo %1$d</string>
+
+    <!-- Programa -->
+    <string name="program_title">Programa</string>
+    <string name="program_empty">Toque nos comandos abaixo para montar o programa.</string>
+    <string name="program_memory">Memória %1$d/%2$d</string>
+    <string name="block_cd">%1$s, bloco %2$d</string>
+    <string name="block_running">em execução</string>
+    <string name="block_breakpoint">ponto de parada</string>
+    <string name="block_toggle_breakpoint">Alternar ponto de parada</string>
+    <string name="repeat_label">REPETIR %1$d</string>
+    <string name="palette_title">Comandos</string>
+    <string name="palette_repeat">Repetir</string>
+    <string name="palette_repeat_until">Repetir até</string>
+    <string name="palette_if">Se</string>
+    <string name="editor_tab_main">Principal</string>
+    <string name="editor_then">ENTÃO</string>
+    <string name="editor_else">SENÃO</string>
+    <string name="editor_caret">Cursor de inserção</string>
+    <string name="editor_slot_program_end">Inserir no fim</string>
+    <string name="editor_slot_end">Inserir no fim deste bloco</string>
+    <string name="editor_trash">Solte aqui para remover</string>
+    <string name="act_move_back">Mover para trás</string>
+    <string name="act_move_forward">Mover para frente</string>
+    <string name="act_delete">Remover bloco</string>
+    <string name="act_times_plus">Mais repetições</string>
+    <string name="act_times_minus">Menos repetições</string>
+    <string name="act_condition">Trocar condição</string>
+    <string name="selected_block">Ações do bloco selecionado: %1$s</string>
+    <string name="palette_full">Memória cheia</string>
+    <string name="paused_breakpoint">Pausado no ponto de parada.</string>
+    <string name="program_edited">Programa alterado: execute de novo para ver a linha do tempo.</string>
+
+    <!-- Inspetor -->
+    <string name="inspector_title">Inspetor</string>
+    <string name="insp_position">Posição</string>
+    <string name="insp_position_value">linha %1$d, coluna %2$d</string>
+    <string name="insp_direction">Direção</string>
+    <string name="insp_carrying">Carregando</string>
+    <string name="insp_carrying_none">nada</string>
+    <string name="insp_carrying_sphere">esfera %1$d</string>
+    <string name="insp_sensors">Sensores</string>
+    <string name="insp_receivers">Receptores</string>
+    <string name="receiver_on">ativo</string>
+    <string name="receiver_off">inativo</string>
+    <string name="insp_tick">Passo</string>
+    <string name="insp_tick_value">%1$d de %2$d (programa: %3$d)</string>
+    <string name="insp_slots">Comandos</string>
+    <string name="insp_battery">Bateria</string>
+    <string name="yes">sim</string>
+    <string name="no">não</string>
+
+    <!-- Resultado -->
+    <string name="outcome_solved">Fase resolvida!</string>
+    <string name="outcome_solved_detail">%1$d comandos · %2$d passos</string>
+    <string name="outcome_failed_title">Algo deu errado</string>
+    <string name="diagnosis">Passo %1$d: %2$s</string>
+    <string name="fail_parede">O Android bateu na parede.</string>
+    <string name="fail_vazio">Ali é um vazio: o Android cairia.</string>
+    <string name="fail_bloqueado">Há algo no caminho.</string>
+    <string name="fail_nada_para_pegar">Não há esfera para pegar à frente.</string>
+    <string name="fail_nada_para_soltar">O Android não está carregando nada.</string>
+    <string name="fail_nada_para_acionar">Não há nada para acionar à frente.</string>
+    <string name="fail_mao_cheia">As mãos do Android já estão ocupadas.</string>
+    <string name="fail_cor_errada">Este receptor só aceita esferas de outra cor.</string>
+    <string name="fail_memoria">A memória estourou.</string>
+    <string name="fail_bateria">A bateria acabou antes de terminar.</string>
+    <string name="fail_objetivo">O programa terminou, mas o objetivo não foi atingido.</string>
+    <string name="fail_timeout">O Android entrou num pensamento infinito.</string>
+
+    <!-- Dicas e listas -->
+    <string name="hint_title">Dica</string>
+    <string name="hint_close">Fechar</string>
+    <string name="level_not_found">Fase não encontrada.</string>
+    <string name="levels_title">Fases</string>
+    <string name="level_item">%1$s · %2$s</string>
+    <!-- Editor 2.0 -->
+    <string name="cond_esfera_a_frente">esfera à frente</string>
+    <string name="cond_caminho_livre">caminho livre</string>
+    <string name="cond_cano_cheio">cano cheio</string>
+    <string name="cond_cor_azul">cor azul</string>
+    <string name="cond_cor_vermelho">cor vermelha</string>
+    <string name="cond_cor_verde">cor verde</string>
+    <string name="cond_pilha_vazia">mãos vazias</string>
+    <string name="block_repeat">Repetir</string>
+    <string name="block_times">%1$d×</string>
+    <string name="block_repeat_until">Repetir até</string>
+    <string name="block_if">Se</string>
+    <string name="block_function">Função %1$d</string>
+    <string name="block_remove">Remover %1$s</string>
+    <string name="block_times_cd">%1$d vezes</string>
+    <string name="block_condition_cd">Condição: %1$s. Toque para trocar</string>
+    <string name="editor_add_end">＋ Adicionar aqui</string>
+    <string name="editor_add_inside">＋ Dentro</string>
+    <string name="undo_removed">Comando removido</string>
+    <string name="undo_action">Desfazer</string>
+</resources>

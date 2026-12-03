@@ -1,0 +1,16 @@
+{
+  "chapter": 2,
+  "title": {"pt": "Corrente", "en": "Current"},
+  "brainModule": "eyes",
+  "terminals": [
+    {"id": "t2-1", "unlock": {"type": "levelCompleted", "levelId": "a2-02"},
+     "text": {"pt": "REGISTRO 0102 — Portas abrem quando alguém decide. Eu decidia por todos. Ninguém reclamava. Ninguém respondia.",
+              "en": "LOG 0102 — Doors open when someone decides. I decided for everyone. Nobody complained. Nobody answered."}},
+    {"id": "t2-2", "unlock": {"type": "levelCompleted", "levelId": "a2-06"},
+     "text": {"pt": "REGISTRO 0117 — Guardei rotinas para não pensar duas vezes. Funcionou. Talvez tenha funcionado bem demais.",
+              "en": "LOG 0117 — I stored routines so I would not have to think twice. It worked. Perhaps it worked too well."}},
+    {"id": "t2-3", "unlock": {"type": "chapterBrilho", "min": 0.60},
+     "text": {"pt": "REGISTRO 0140 — Agora você enxerga os fios. Eu enxergava só os fios. Olhe também para quem está do outro lado deles.",
+              "en": "LOG 0140 — Now you can see the wires. I saw only the wires. Look also at whoever is on the other end."}}
+  ]
+}

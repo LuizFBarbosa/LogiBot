@@ -1,0 +1,32 @@
+{
+  "schema": 1,
+  "id": "a3-02",
+  "chapter": 3,
+  "order": 4,
+  "title": {"pt": "Triagem", "en": "Sorting"},
+  "teaches": ["conditional", "color"],
+  "grid": {"w": 5, "h": 7, "tiles": ["##v##", "##v##", "##v##", "##v##", "##v##", "##v##", "#...#"]},
+  "entities": [
+    {"type": "android", "x": 2, "y": 6, "dir": "N"},
+    {"type": "sphere", "x": 2, "y": 0, "color": "red"},
+    {"type": "sphere", "x": 2, "y": 1, "color": "blue"},
+    {"type": "sphere", "x": 2, "y": 2, "color": "red"},
+    {"type": "sphere", "x": 2, "y": 3, "color": "blue"},
+    {"type": "sphere", "x": 2, "y": 4, "color": "blue"},
+    {"type": "sphere", "x": 2, "y": 5, "color": "red"},
+    {"type": "receiver", "x": 1, "y": 6, "id": "rv", "color": "red"},
+    {"type": "receiver", "x": 3, "y": 6, "id": "ra", "color": "blue"}
+  ],
+  "goal": {"allActive": ["rv", "ra"], "deliverAll": true},
+  "allowedCommands": ["ANDAR", "GIRAR_ESQ", "GIRAR_DIR", "PEGAR", "SOLTAR", "REPETIR", "SE", "REPETIR_ATE"],
+  "memorySlots": 10,
+  "parSlots": 9,
+  "parTicks": 24,
+  "predict": {"enabled": false},
+  "referenceSolution": [{"op": "REPETIR", "n": 6, "body": ["PEGAR", {"op": "SE", "cond": "COR_VERMELHO", "then": ["GIRAR_ESQ", "SOLTAR", "GIRAR_DIR"], "else": ["GIRAR_DIR", "SOLTAR", "GIRAR_ESQ"]}]}],
+  "hints": {
+    "pt": ["Cada receptor só aceita esferas da sua cor (veja o símbolo).", "SE escolhe entre dois caminhos conforme um sensor, como COR_VERMELHO da esfera que o Android segura.", "Dentro de um REPETIR: pegue, e SE for vermelha entregue à esquerda, SENÃO à direita."],
+    "en": ["Each receiver only accepts spheres of its own color (see the symbol).", "IF picks between two paths depending on a sensor, like COR_VERMELHO for the held sphere.", "Inside a REPEAT: pick up, then IF it is red deliver to the left, ELSE to the right."]
+  },
+  "story": null
+}

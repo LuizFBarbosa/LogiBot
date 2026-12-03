@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "id": "a3-03",
+  "chapter": 3,
+  "order": 5,
+  "title": {"pt": "Espiral", "en": "Spiral"},
+  "teaches": ["conditional", "sensor"],
+  "grid": {"w": 9, "h": 7, "tiles": ["#########", "#.......#", "#######.#", "###...#.#", "###.###.#", "###.....#", "#########"]},
+  "entities": [
+    {"type": "android", "x": 1, "y": 1, "dir": "E"},
+    {"type": "sphere", "x": 2, "y": 1, "color": "none"},
+    {"type": "receiver", "x": 5, "y": 3, "id": "r1"}
+  ],
+  "goal": {"allActive": ["r1"]},
+  "allowedCommands": ["ANDAR", "GIRAR_ESQ", "GIRAR_DIR", "PEGAR", "SOLTAR", "REPETIR", "SE", "REPETIR_ATE"],
+  "memorySlots": 9,
+  "parSlots": 7,
+  "parTicks": 23,
+  "predict": {"enabled": true, "mode": "sphereFinalTile", "target": "sphere:0"},
+  "referenceSolution": ["PEGAR", {"op": "REPETIR", "n": 3, "body": [{"op": "REPETIR", "n": 7, "body": [{"op": "SE", "cond": "CAMINHO_LIVRE", "then": ["ANDAR"], "else": ["GIRAR_DIR"]}]}]}, "SOLTAR"],
+  "hints": {
+    "pt": ["O corredor sempre vira para o mesmo lado, mas cada trecho tem um tamanho.", "CAMINHO_LIVRE diz se dá para andar. Use SE para decidir entre andar e virar.", "Repita a decisão: SE CAMINHO_LIVRE ande, SENÃO vire à direita. Conte quantas decisões levam até o receptor."],
+    "en": ["The corridor always turns the same way, but each stretch has a different length.", "CAMINHO_LIVRE tells whether you can walk. Use IF to choose between walking and turning.", "Repeat the decision: IF CAMINHO_LIVRE walk, ELSE turn right. Count how many decisions it takes to reach the receiver."]
+  },
+  "story": null
+}

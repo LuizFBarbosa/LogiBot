@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Idioma padrão: pt-BR. Traduções em values-en/. -->
+<resources>
+    <string name="app_name" translatable="false">LogiBot</string>
+    <string name="home_tagline">Programe o Android. Acenda a fábrica.</string>
+    <string name="home_play">Jogar</string>
+    <string name="home_chapters">Capítulos</string>
+    <string name="home_settings">Configurações</string>
+    <string name="home_engine_version">Motor de fases v%1$d</string>
+    <string name="cd_brain_logo">Cérebro de Luz, a cabeça do Android</string>
+
+    <string name="nav_back">Voltar</string>
+
+    <string name="chapters_title">Capítulos</string>
+    <string name="settings_title">Configurações</string>
+    <string name="game_title_format">Fase %1$s</string>
+</resources>

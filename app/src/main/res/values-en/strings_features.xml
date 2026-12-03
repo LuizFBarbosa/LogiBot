@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="ghost_off">Ghost off</string>
+    <string name="ghost_best">Ghost: Best</string>
+    <string name="ghost_reference">Ghost: Reference</string>
+    <string name="ghost_label_best">Best</string>
+    <string name="ghost_label_reference">Reference</string>
+    <string name="ghost_discarded">The level was updated and your best solution no longer works: the ghost was discarded.</string>
+    <string name="compare">Compare</string>
+    <string name="compare_title">Compare solutions</string>
+    <string name="compare_current">Current</string>
+    <string name="compare_best">Best</string>
+    <string name="compare_reference">Reference</string>
+    <string name="compare_slots">Commands: %1$s</string>
+    <string name="compare_ticks">Steps: %1$s</string>
+    <string name="compare_luz">Light: %1$s</string>
+    <string name="compare_none">—</string>
+    <string name="compare_only_here">only here</string>
+    <string name="compare_tick">Shared step: %1$d</string>
+    <string name="compare_run_first">Run your program to compare step by step.</string>
+    <string name="close">Close</string>
+
+    <string name="hint_level">Hint %1$d</string>
+    <string name="hint_locked_2">Unlocked after 1 attempt or 45 seconds.</string>
+    <string name="hint_locked_3">Unlocked after 2 attempts.</string>
+    <string name="hint_buy">Use 1 fuse (you have %1$d)</string>
+    <string name="hint_no_fuse">No fuses right now. One regenerates every 30 minutes (and you get 1 for 3 stars).</string>
+    <string name="hint_fuses">Fuses: %1$d of 3</string>
+    <string name="diagnosis_title">Diagnosis</string>
+    <string name="diagnosis_jump">See step</string>
+
+    <string name="predict_title">What will happen?</string>
+    <string name="predict_sphere">Tap the tile where the sphere will stop.</string>
+    <string name="predict_terms">Check what will be lit/active at the end.</string>
+    <string name="predict_tile">row %1$d, column %2$d</string>
+    <string name="predict_confirm">Confirm prediction</string>
+    <string name="predict_skip">Skip</string>
+    <string name="predict_watching">Prediction saved. See if you got it!</string>
+    <string name="predict_right">You predicted it!</string>
+    <string name="predict_wrong">Not quite.</string>
+    <string name="predict_bonus">+10 bonus Light</string>
+    <string name="predict_surprise_passed">The sphere went through row %1$d, column %2$d and kept going.</string>
+    <string name="predict_surprise_settled">The sphere ended at row %1$d, column %2$d.</string>
+    <string name="predict_surprise_active">%1$s became active here.</string>
+    <string name="predict_surprise_never">%1$s never became active.</string>
+    <string name="predict_surprise_jump">See the surprise point</string>
+
+    <string name="achievement_unlocked">Achievement: %1$s</string>
+</resources>

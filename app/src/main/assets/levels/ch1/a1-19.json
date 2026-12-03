@@ -1,0 +1,32 @@
+{
+  "schema": 1,
+  "id": "a1-19",
+  "chapter": 1,
+  "order": 19,
+  "title": {"pt": "Cata-Vento", "en": "Pinwheel"},
+  "teaches": ["loop"],
+  "grid": {"w": 5, "h": 5, "tiles": ["##.##", "##.##", ".....", "##.##", "##.##"]},
+  "entities": [
+    {"type": "android", "x": 2, "y": 2, "dir": "N"},
+    {"type": "sphere", "x": 2, "y": 1, "color": "none"},
+    {"type": "sphere", "x": 3, "y": 2, "color": "none"},
+    {"type": "sphere", "x": 2, "y": 3, "color": "none"},
+    {"type": "sphere", "x": 1, "y": 2, "color": "none"},
+    {"type": "receiver", "x": 2, "y": 0, "id": "r1"},
+    {"type": "receiver", "x": 4, "y": 2, "id": "r2"},
+    {"type": "receiver", "x": 2, "y": 4, "id": "r3"},
+    {"type": "receiver", "x": 0, "y": 2, "id": "r4"}
+  ],
+  "goal": {"allActive": ["r1", "r2", "r3", "r4"]},
+  "allowedCommands": ["ANDAR", "GIRAR_ESQ", "GIRAR_DIR", "PEGAR", "SOLTAR", "REPETIR"],
+  "memorySlots": 10,
+  "parSlots": 8,
+  "parTicks": 28,
+  "predict": {"enabled": false},
+  "referenceSolution": [{"op": "REPETIR", "n": 4, "body": ["PEGAR", "ANDAR", "SOLTAR", "GIRAR_DIR", "GIRAR_DIR", "ANDAR", "GIRAR_ESQ"]}],
+  "hints": {
+    "pt": ["Quatro braços, quatro entregas, e o Android no meio.", "Depois de cada entrega, volte ao centro e fique de frente para o próximo braço.", "Uma volta: pegar, avançar, entregar, dar meia-volta, voltar ao centro e virar para o próximo braço."],
+    "en": ["Four arms, four deliveries, and the Android in the middle.", "After each delivery, go back to the center and face the next arm.", "One round: pick up, step, deliver, turn around, go back to the center and face the next arm."]
+  },
+  "story": null
+}

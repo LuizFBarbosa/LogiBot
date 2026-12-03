@@ -1,0 +1,30 @@
+{
+  "schema": 1,
+  "id": "a3-05",
+  "chapter": 3,
+  "order": 9,
+  "title": {"pt": "Cano Sensível", "en": "Sensing Pipe"},
+  "teaches": ["sensor"],
+  "grid": {"w": 10, "h": 3, "tiles": ["#.#######.", "..........", "##########"]},
+  "entities": [
+    {"type": "android", "x": 1, "y": 1, "dir": "N"},
+    {"type": "valve", "x": 1, "y": 0, "id": "v1"},
+    {"type": "sphere", "x": 2, "y": 1, "color": "none"},
+    {"type": "pipe", "id": "p1", "valve": "v1", "path": [[2, 0], [3, 0], [4, 0], [5, 0], [6, 0], [7, 0], [8, 0], [8, 1], [7, 1], [6, 1], [5, 1], [4, 1]]},
+    {"type": "tank", "x": 9, "y": 0, "id": "t1", "pipe": "p1"},
+    {"type": "door", "x": 4, "y": 1, "id": "d1", "input": "t1"},
+    {"type": "receiver", "x": 9, "y": 1, "id": "r1"}
+  ],
+  "goal": {"allActive": ["r1"]},
+  "allowedCommands": ["ANDAR", "GIRAR_ESQ", "GIRAR_DIR", "PEGAR", "SOLTAR", "REPETIR", "SE", "REPETIR_ATE", "ACIONAR"],
+  "memorySlots": 12,
+  "parSlots": 11,
+  "parTicks": 19,
+  "predict": {"enabled": false},
+  "referenceSolution": ["ACIONAR", "GIRAR_DIR", "PEGAR", {"op": "REPETIR", "n": 2, "body": ["ANDAR"]}, {"op": "REPETIR_ATE", "cond": "CANO_CHEIO", "body": ["GIRAR_DIR", "GIRAR_ESQ"]}, {"op": "REPETIR", "n": 5, "body": ["ANDAR"]}, "SOLTAR"],
+  "hints": {
+    "pt": ["A porta só abre quando o cano que passa por ela estiver cheio.", "CANO_CHEIO diz se o cano no tile à frente já recebeu o líquido.", "Abra a válvula, pegue a esfera, pare diante da porta e espere até o cano encher."],
+    "en": ["The door only opens when the pipe running through it is full.", "CANO_CHEIO tells whether the pipe on the tile ahead already has liquid.", "Open the valve, pick up the sphere, stop in front of the door and wait until the pipe fills."]
+  },
+  "story": null
+}

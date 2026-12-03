@@ -1,0 +1,30 @@
+{
+  "schema": 1,
+  "id": "a2-10",
+  "chapter": 2,
+  "order": 4,
+  "title": {"pt": "Porta Dupla", "en": "Double Door"},
+  "teaches": ["door", "loop"],
+  "grid": {"w": 8, "h": 3, "tiles": ["#.##.###", "........", "########"]},
+  "entities": [
+    {"type": "android", "x": 0, "y": 1, "dir": "E"},
+    {"type": "sphere", "x": 1, "y": 1, "color": "none"},
+    {"type": "lever", "x": 1, "y": 0, "id": "l1"},
+    {"type": "door", "x": 3, "y": 1, "id": "d1", "input": "l1"},
+    {"type": "lever", "x": 4, "y": 0, "id": "l2"},
+    {"type": "door", "x": 6, "y": 1, "id": "d2", "input": "l2"},
+    {"type": "receiver", "x": 7, "y": 1, "id": "r1"}
+  ],
+  "goal": {"allActive": ["r1"]},
+  "allowedCommands": ["ANDAR", "GIRAR_ESQ", "GIRAR_DIR", "PEGAR", "SOLTAR", "ACIONAR", "REPETIR"],
+  "memorySlots": 11,
+  "parSlots": 9,
+  "parTicks": 14,
+  "predict": {"enabled": false},
+  "referenceSolution": ["PEGAR", {"op": "REPETIR", "n": 2, "body": ["ANDAR", "GIRAR_ESQ", "ACIONAR", "GIRAR_DIR", "ANDAR", "ANDAR"]}, "SOLTAR"],
+  "hints": {
+    "pt": ["Duas portas, cada uma com a sua alavanca logo antes.", "O trecho até a primeira porta é igual ao trecho até a segunda.", "Uma volta do laço: avançar, abrir a porta pela alavanca de cima e atravessar."],
+    "en": ["Two doors, each with its own lever just before it.", "The stretch up to the first door is the same as the stretch up to the second.", "One round of the loop: step forward, open the door with the lever above and go through."]
+  },
+  "story": null
+}

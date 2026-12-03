@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "id": "a3-12",
+  "chapter": 3,
+  "order": 8,
+  "title": {"pt": "Espiral Esquerda", "en": "Left Spiral"},
+  "teaches": ["conditional", "sensor"],
+  "grid": {"w": 10, "h": 7, "tiles": ["##########", "###......#", "###.####.#", "###....#.#", "########.#", "#........#", "##########"]},
+  "entities": [
+    {"type": "android", "x": 1, "y": 5, "dir": "E"},
+    {"type": "sphere", "x": 2, "y": 5, "color": "none"},
+    {"type": "receiver", "x": 6, "y": 3, "id": "r1"}
+  ],
+  "goal": {"allActive": ["r1"]},
+  "allowedCommands": ["ANDAR", "GIRAR_ESQ", "GIRAR_DIR", "PEGAR", "SOLTAR", "REPETIR", "SE", "REPETIR_ATE"],
+  "memorySlots": 9,
+  "parSlots": 7,
+  "parTicks": 26,
+  "predict": {"enabled": false},
+  "referenceSolution": ["PEGAR", {"op": "REPETIR", "n": 4, "body": [{"op": "REPETIR", "n": 6, "body": [{"op": "SE", "cond": "CAMINHO_LIVRE", "then": ["ANDAR"], "else": ["GIRAR_ESQ"]}]}]}, "SOLTAR"],
+  "hints": {
+    "pt": ["Outra espiral, agora virando para o outro lado e com trechos de tamanhos novos.", "A mesma ideia da Espiral funciona: decidir a cada passo entre andar e virar.", "Conte quantas decisões levam até ficar de frente para o receptor e organize essa conta em dois laços."],
+    "en": ["Another spiral, now turning the other way and with new stretch lengths.", "The same idea as the Spiral works: decide at each step between walking and turning.", "Count how many decisions it takes to face the receiver and arrange that count in two loops."]
+  },
+  "story": null
+}

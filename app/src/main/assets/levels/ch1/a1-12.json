@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "id": "a1-12",
+  "chapter": 1,
+  "order": 8,
+  "title": {"pt": "Quadrado", "en": "Square"},
+  "teaches": ["loop"],
+  "grid": {"w": 5, "h": 5, "tiles": [".....", "####.", ".###.", ".###.", "....."]},
+  "entities": [
+    {"type": "android", "x": 0, "y": 0, "dir": "E"},
+    {"type": "sphere", "x": 1, "y": 0, "color": "none"},
+    {"type": "receiver", "x": 0, "y": 2, "id": "r1"}
+  ],
+  "goal": {"allActive": ["r1"]},
+  "allowedCommands": ["ANDAR", "GIRAR_ESQ", "GIRAR_DIR", "PEGAR", "SOLTAR", "REPETIR"],
+  "memorySlots": 10,
+  "parSlots": 7,
+  "parTicks": 18,
+  "predict": {"enabled": false},
+  "referenceSolution": ["PEGAR", {"op": "REPETIR", "n": 3, "body": [{"op": "REPETIR", "n": 4, "body": ["ANDAR"]}, "GIRAR_DIR"]}, "ANDAR", "SOLTAR"],
+  "hints": {
+    "pt": ["O caminho dá a volta num bloco quadrado.", "Três lados são iguais: andar até o canto e virar. Um REPETIR pode ficar dentro de outro.", "Repita três vezes o lado do quadrado (andar até o canto e virar à direita); no último lado, pare antes do receptor."],
+    "en": ["The path goes around a square block.", "Three sides are the same: walk to the corner and turn. A REPEAT can go inside another.", "Repeat the side of the square three times (walk to the corner and turn right); on the last side, stop before the receiver."]
+  },
+  "story": null
+}

@@ -1,0 +1,30 @@
+{
+  "schema": 1,
+  "id": "a2-12",
+  "chapter": 2,
+  "order": 7,
+  "title": {"pt": "Isto ou Aquilo", "en": "This or That"},
+  "teaches": ["gate"],
+  "grid": {"w": 9, "h": 3, "tiles": [".#####.##", ".........", "####.####"]},
+  "entities": [
+    {"type": "android", "x": 2, "y": 1, "dir": "E"},
+    {"type": "sphere", "x": 3, "y": 1, "color": "none"},
+    {"type": "lever", "x": 0, "y": 0, "id": "l1"},
+    {"type": "lever", "x": 4, "y": 2, "id": "l2"},
+    {"type": "gate", "x": 6, "y": 0, "id": "g1", "op": "OR", "inputs": ["l1", "l2"]},
+    {"type": "door", "x": 6, "y": 1, "id": "d1", "input": "g1"},
+    {"type": "receiver", "x": 8, "y": 1, "id": "r1"}
+  ],
+  "goal": {"allActive": ["r1"]},
+  "allowedCommands": ["ANDAR", "GIRAR_ESQ", "GIRAR_DIR", "PEGAR", "SOLTAR", "ACIONAR", "REPETIR"],
+  "memorySlots": 11,
+  "parSlots": 9,
+  "parTicks": 10,
+  "predict": {"enabled": false},
+  "referenceSolution": ["PEGAR", {"op": "REPETIR", "n": 2, "body": ["ANDAR"]}, "GIRAR_DIR", "ACIONAR", "GIRAR_ESQ", {"op": "REPETIR", "n": 3, "body": ["ANDAR"]}, "SOLTAR"],
+  "hints": {
+    "pt": ["A porta está ligada a duas alavancas por uma porta lógica OR.", "Com OR, basta UMA entrada ligada para a porta abrir.", "Escolha a alavanca que fica no seu caminho; a outra pode ficar como está."],
+    "en": ["The door is wired to two levers through an OR gate.", "With OR, just ONE input on is enough for the door to open.", "Pick the lever that is on your way; the other one can stay as it is."]
+  },
+  "story": null
+}

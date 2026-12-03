@@ -1,0 +1,28 @@
+{
+  "schema": 1,
+  "id": "a1-20",
+  "chapter": 1,
+  "order": 20,
+  "title": {"pt": "Linha de Montagem", "en": "Assembly Line"},
+  "teaches": ["loop", "rail"],
+  "grid": {"w": 5, "h": 4, "tiles": [">>>>B", "###.#", "###.#", "###.#"]},
+  "entities": [
+    {"type": "android", "x": 3, "y": 2, "dir": "N"},
+    {"type": "sphere", "x": 0, "y": 0, "color": "none"},
+    {"type": "sphere", "x": 1, "y": 0, "color": "none"},
+    {"type": "sphere", "x": 2, "y": 0, "color": "none"},
+    {"type": "receiver", "x": 3, "y": 3, "id": "r1"}
+  ],
+  "goal": {"allActive": ["r1"], "deliverAll": true},
+  "allowedCommands": ["ANDAR", "GIRAR_ESQ", "GIRAR_DIR", "PEGAR", "SOLTAR", "REPETIR"],
+  "memorySlots": 12,
+  "parSlots": 9,
+  "parTicks": 24,
+  "predict": {"enabled": false},
+  "referenceSolution": [{"op": "REPETIR", "n": 3, "body": ["ANDAR", "PEGAR", "GIRAR_DIR", "GIRAR_DIR", "ANDAR", "SOLTAR", "GIRAR_DIR", "GIRAR_DIR"]}],
+  "hints": {
+    "pt": ["As esferas chegam pelo trilho e param no batente.", "Cada volta é igual: buscar a esfera no fim do trilho e levá-la ao receptor lá embaixo.", "Comece a volta andando até o trilho: isso também dá tempo para a próxima esfera chegar."],
+    "en": ["The spheres arrive on the rail and stop at the bumper.", "Every round is the same: fetch the sphere at the end of the rail and take it to the receiver below.", "Start the round by walking up to the rail: that also gives the next sphere time to arrive."]
+  },
+  "story": null
+}

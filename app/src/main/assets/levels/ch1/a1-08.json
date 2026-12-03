@@ -1,0 +1,23 @@
+{
+  "schema": 1, "id": "a1-08", "chapter": 1, "order": 16,
+  "title": {"pt": "Dois Caminhos", "en": "Two Paths"},
+  "teaches": ["loop", "rail"],
+  "grid": {"w": 10, "h": 4, "tiles": ["##########", "###>>>.###", "..........", "##########"]},
+  "entities": [
+    {"type": "android", "x": 0, "y": 2, "dir": "E"},
+    {"type": "sphere", "x": 1, "y": 2, "color": "none"},
+    {"type": "sphere", "x": 4, "y": 2, "color": "none"},
+    {"type": "receiver", "x": 6, "y": 1, "id": "r1"},
+    {"type": "receiver", "x": 9, "y": 2, "id": "r2"}
+  ],
+  "goal": {"allActive": ["r1", "r2"]},
+  "allowedCommands": ["ANDAR", "GIRAR_ESQ", "GIRAR_DIR", "PEGAR", "SOLTAR", "REPETIR"],
+  "memorySlots": 12, "parSlots": 10, "parTicks": 14, "energyBudget": 56,
+  "predict": {"enabled": false},
+  "referenceSolution": ["PEGAR", {"op":"REPETIR","n":3,"body":["ANDAR"]}, "GIRAR_ESQ", "SOLTAR", "GIRAR_DIR", "PEGAR", {"op":"REPETIR","n":5,"body":["ANDAR"]}, "SOLTAR"],
+  "hints": {
+    "pt": ["Há dois receptores: um você alcança com um trilho, o outro só caminhando.", "A primeira esfera bloqueia seu caminho até ser pega. Entregue-a pelo trilho antes de ir atrás da segunda.", "Estrutura: PEGAR, REPETIR ? { ? }, ?, SOLTAR, ?, PEGAR, REPETIR ? { ? }, SOLTAR."],
+    "en": ["There are two receivers: one you reach with a rail, the other only by walking.", "The first sphere blocks your way until you pick it up. Deliver it by rail before going for the second one.", "Structure: pick up, REPEAT ? { ? }, ?, drop, ?, pick up, REPEAT ? { ? }, drop."]
+  },
+  "story": null
+}

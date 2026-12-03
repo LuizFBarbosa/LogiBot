@@ -1,0 +1,32 @@
+{
+  "schema": 1,
+  "id": "a2-04",
+  "chapter": 2,
+  "order": 8,
+  "title": {"pt": "Duas Chaves", "en": "Two Keys"},
+  "teaches": ["gate"],
+  "grid": {"w": 7, "h": 3, "tiles": ["#.#.#.#", ".......", "#.#.#.."]},
+  "entities": [
+    {"type": "android", "x": 0, "y": 1, "dir": "E"},
+    {"type": "lever", "x": 1, "y": 0, "id": "l1"},
+    {"type": "lever", "x": 3, "y": 0, "id": "l2"},
+    {"type": "gate", "x": 5, "y": 0, "id": "g1", "op": "AND", "inputs": ["l1", "l2"]},
+    {"type": "lamp", "x": 6, "y": 1, "id": "k1", "input": "g1"},
+    {"type": "gate", "x": 1, "y": 2, "id": "g2", "op": "OR", "inputs": ["l1", "l2"]},
+    {"type": "gate", "x": 3, "y": 2, "id": "g3", "op": "NOT", "inputs": ["l1"]},
+    {"type": "lamp", "x": 5, "y": 2, "id": "k2", "input": "g2"},
+    {"type": "lamp", "x": 6, "y": 2, "id": "k3", "input": "g3"}
+  ],
+  "goal": {"allActive": ["k1"]},
+  "allowedCommands": ["ANDAR", "GIRAR_ESQ", "GIRAR_DIR", "PEGAR", "SOLTAR", "ACIONAR", "REPETIR"],
+  "memorySlots": 9,
+  "parSlots": 6,
+  "parTicks": 10,
+  "predict": {"enabled": true, "mode": "receiversActive"},
+  "referenceSolution": [{"op": "REPETIR", "n": 2, "body": ["ANDAR", "GIRAR_ESQ", "ACIONAR", "GIRAR_DIR", "ANDAR"]}],
+  "hints": {
+    "pt": ["A lâmpada principal só acende com as duas alavancas ligadas.", "A porta lógica AND exige todas as entradas ligadas; OR basta uma; NOT inverte.", "Ligue a primeira alavanca, ande até a segunda e ligue-a também."],
+    "en": ["The main lamp only lights up with both levers on.", "An AND gate needs every input on; OR needs just one; NOT inverts.", "Turn on the first lever, walk to the second and turn it on too."]
+  },
+  "story": null
+}

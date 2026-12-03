@@ -1,0 +1,28 @@
+{
+  "schema": 1,
+  "id": "a3-11",
+  "chapter": 3,
+  "order": 6,
+  "title": {"pt": "Dois Trilhos", "en": "Two Rails"},
+  "teaches": ["conditional", "color"],
+  "grid": {"w": 5, "h": 4, "tiles": ["#v###", "#v.##", "#>..#", "##^##"]},
+  "entities": [
+    {"type": "android", "x": 2, "y": 2, "dir": "N"},
+    {"type": "sphere", "x": 1, "y": 0, "color": "red"},
+    {"type": "sphere", "x": 2, "y": 3, "color": "blue"},
+    {"type": "receiver", "x": 2, "y": 1, "id": "rv", "color": "red"},
+    {"type": "receiver", "x": 3, "y": 2, "id": "ra", "color": "blue"}
+  ],
+  "goal": {"allActive": ["rv", "ra"], "deliverAll": true},
+  "allowedCommands": ["ANDAR", "GIRAR_ESQ", "GIRAR_DIR", "PEGAR", "SOLTAR", "REPETIR", "SE", "REPETIR_ATE"],
+  "memorySlots": 8,
+  "parSlots": 8,
+  "parTicks": 10,
+  "predict": {"enabled": false},
+  "referenceSolution": [{"op": "REPETIR", "n": 2, "body": [{"op": "REPETIR_ATE", "cond": "ESFERA_A_FRENTE", "body": ["GIRAR_ESQ"]}, "PEGAR", {"op": "SE", "cond": "COR_VERMELHO", "then": ["GIRAR_DIR"], "else": ["GIRAR_ESQ"]}, "SOLTAR"]}],
+  "hints": {
+    "pt": ["Duas esferas chegam por trilhos diferentes, em momentos diferentes.", "Gire até encontrar uma esfera; a cor dela diz para que lado virar antes de entregar.", "Em cada volta: gire até ter uma esfera à frente, pegue, vire conforme a cor e entregue."],
+    "en": ["Two spheres arrive on different rails, at different moments.", "Turn until you find a sphere; its color tells you which way to turn before delivering.", "Each round: turn until a sphere is ahead, pick it up, turn according to its color and deliver."]
+  },
+  "story": null
+}

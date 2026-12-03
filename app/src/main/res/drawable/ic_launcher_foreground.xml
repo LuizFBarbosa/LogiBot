@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Ícone original: cabeça de Android com lâmpada ("Cérebro de Luz"). Zona segura 66dp centrada. -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- halo -->
+    <path
+        android:fillColor="#40FFB547"
+        android:pathData="M54,22m-14,0a14,14 0,1 1,28 0a14,14 0,1 1,-28 0" />
+    <!-- lâmpada -->
+    <path
+        android:fillColor="#FFFFB547"
+        android:strokeColor="#FFC9D3DD"
+        android:strokeWidth="2"
+        android:pathData="M54,22m-7,0a7,7 0,1 1,14 0a7,7 0,1 1,-14 0" />
+    <!-- antena -->
+    <path
+        android:strokeColor="#FFC9D3DD"
+        android:strokeWidth="2.5"
+        android:pathData="M54,29L54,37" />
+    <!-- cabeça -->
+    <path
+        android:fillColor="#FF26303B"
+        android:strokeColor="#FFC9D3DD"
+        android:strokeWidth="2.5"
+        android:pathData="M38,37L70,37A10,10 0,0 1,80 47L80,74A10,10 0,0 1,70 84L38,84A10,10 0,0 1,28 74L28,47A10,10 0,0 1,38 37Z" />
+    <!-- olhos -->
+    <path
+        android:fillColor="#FFFFB547"
+        android:pathData="M44,56m-5,0a5,5 0,1 1,10 0a5,5 0,1 1,-10 0" />
+    <path
+        android:fillColor="#FFFFB547"
+        android:pathData="M64,56m-5,0a5,5 0,1 1,10 0a5,5 0,1 1,-10 0" />
+    <!-- LEDs de memória -->
+    <path
+        android:fillColor="#FF4FD1C5"
+        android:pathData="M39,70h6v4h-6zM47,70h6v4h-6zM55,70h6v4h-6zM63,70h6v4h-6z" />
+</vector>

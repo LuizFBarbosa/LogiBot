@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Painel de cima (visual 2.0) -->
+    <string name="hud_commands">Comandos</string>
+    <string name="hud_steps">Passos</string>
+    <string name="hud_goal">Objetivo</string>
+    <string name="hud_target">⭐ meta %1$d</string>
+    <string name="hud_goal_done">concluído!</string>
+    <string name="hud_goal_todo">a fazer</string>
+    <string name="hud_commands_cd">Comandos: %1$d de %2$d. Meta para 3 estrelas: %3$d</string>
+    <string name="hud_steps_cd">Passos: %1$s (≈ = previsto antes de executar). Meta: %2$d</string>
+    <string name="hud_goal_cd">Objetivo: %1$d de %2$d</string>
+    <string name="hud_head_lit">Cabeça do Android acesa: objetivo cumprido</string>
+    <string name="hud_head_off">Cabeça do Android apagada: objetivo ainda não cumprido</string>
+    <!-- Cérebro de Luz (HUD) -->
+    <string name="hud_memory">Memória</string>
+    <string name="hud_battery">Bateria</string>
+    <string name="hud_brilho">Brilho</string>
+    <string name="hud_memory_cd">Memória: %1$d de %2$d comandos, meta %3$d. %4$s</string>
+    <string name="hud_battery_cd">Bateria: %1$d por cento</string>
+    <string name="hud_brilho_cd">Brilho: %1$d de %2$d receptores do objetivo</string>
+    <string name="zone_optimal">ótimo</string>
+    <string name="zone_above_par">acima do par</string>
+    <string name="zone_blocked">memória cheia</string>
+    <string name="brain_cd">Cérebro de Luz. Módulo do capítulo com %1$d por cento de brilho. %2$s</string>
+    <string name="brain_mood_max">Luz máxima!</string>
+    <string name="brain_mood_above">Acima do par.</string>
+
+    <!-- Vitória -->
+    <string name="victory_title">Fase resolvida!</string>
+    <string name="victory_stars_cd">%1$d de 3 estrelas</string>
+    <string name="victory_luz">Luz %1$d</string>
+    <string name="victory_new_best">Novo recorde!</string>
+    <string name="victory_previous_best">Recorde anterior: %1$d</string>
+    <string name="victory_best_kept">Seu recorde continua: %1$d</string>
+    <string name="victory_slots">Comandos: %1$d (meta %2$d)</string>
+    <string name="victory_ticks">Passos: %1$d (meta %2$d)</string>
+    <string name="victory_tip_slots">Dá para usar menos blocos: tente chegar ao meta de comandos.</string>
+    <string name="victory_tip_ticks">Mesmos comandos, menos passos: existe um caminho mais curto.</string>
+    <string name="victory_perfect">Solução perfeita: meta de comandos e de passos.</string>
+    <string name="victory_chapter_brilho">Brilho do capítulo %1$d: %2$d%% → %3$d%%</string>
+    <string name="victory_evolved">O módulo da cabeça evoluiu!</string>
+    <string name="victory_terminal">Novo registro desbloqueado</string>
+    <string name="victory_next">Próxima fase</string>
+    <string name="victory_improve">Melhorar</string>
+    <string name="victory_levels">Fases</string>
+
+    <!-- Progresso -->
+    <string name="home_total_luz">Luz total: %1$d</string>
+    <string name="level_progress_cd">%1$d de 3 estrelas, melhor Luz %2$d</string>
+    <string name="level_not_done">não resolvida</string>
+</resources>

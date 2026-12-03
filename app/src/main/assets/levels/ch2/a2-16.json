@@ -1,0 +1,29 @@
+{
+  "schema": 1,
+  "id": "a2-16",
+  "chapter": 2,
+  "order": 13,
+  "title": {"pt": "Célula de Energia", "en": "Power Cell"},
+  "teaches": ["door"],
+  "grid": {"w": 8, "h": 3, "tiles": ["#.######", "........", "########"]},
+  "entities": [
+    {"type": "android", "x": 0, "y": 1, "dir": "E"},
+    {"type": "sphere", "x": 1, "y": 1, "color": "none"},
+    {"type": "sphere", "x": 3, "y": 1, "color": "none"},
+    {"type": "receiver", "x": 1, "y": 0, "id": "r1"},
+    {"type": "door", "x": 5, "y": 1, "id": "d1", "input": "r1"},
+    {"type": "receiver", "x": 7, "y": 1, "id": "r2"}
+  ],
+  "goal": {"allActive": ["r1", "r2"]},
+  "allowedCommands": ["ANDAR", "GIRAR_ESQ", "GIRAR_DIR", "PEGAR", "SOLTAR", "ACIONAR", "REPETIR"],
+  "memorySlots": 12,
+  "parSlots": 10,
+  "parTicks": 12,
+  "predict": {"enabled": false},
+  "referenceSolution": ["PEGAR", "ANDAR", "GIRAR_ESQ", "SOLTAR", "GIRAR_DIR", "ANDAR", "PEGAR", {"op": "REPETIR", "n": 4, "body": ["ANDAR"]}, "SOLTAR"],
+  "hints": {
+    "pt": ["A porta não tem alavanca: o fio dela vem de um receptor.", "Um receptor ativo também manda sinal, como uma alavanca ligada.", "Entregue a primeira esfera no receptor de cima para abrir a porta; a segunda passa por ela."],
+    "en": ["The door has no lever: its wire comes from a receiver.", "An active receiver also sends a signal, like a lever that is on.", "Deliver the first sphere to the upper receiver to open the door; the second one goes through it."]
+  },
+  "story": null
+}

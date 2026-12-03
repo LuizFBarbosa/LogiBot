@@ -1,0 +1,30 @@
+{
+  "schema": 1,
+  "id": "a2-17",
+  "chapter": 2,
+  "order": 15,
+  "title": {"pt": "Entregas Irregulares", "en": "Uneven Deliveries"},
+  "teaches": ["functions"],
+  "grid": {"w": 8, "h": 3, "tiles": ["#.#..#.#", "........", "########"]},
+  "entities": [
+    {"type": "android", "x": 0, "y": 1, "dir": "E"},
+    {"type": "sphere", "x": 1, "y": 1, "color": "none"},
+    {"type": "sphere", "x": 3, "y": 1, "color": "none"},
+    {"type": "sphere", "x": 6, "y": 1, "color": "none"},
+    {"type": "receiver", "x": 1, "y": 0, "id": "r1"},
+    {"type": "receiver", "x": 3, "y": 0, "id": "r2"},
+    {"type": "receiver", "x": 6, "y": 0, "id": "r3"}
+  ],
+  "goal": {"allActive": ["r1", "r2", "r3"]},
+  "allowedCommands": ["ANDAR", "GIRAR_ESQ", "GIRAR_DIR", "PEGAR", "SOLTAR", "ACIONAR", "REPETIR", "F1"],
+  "memorySlots": 12,
+  "parSlots": 11,
+  "parTicks": 18,
+  "predict": {"enabled": false},
+  "referenceSolution": {"main": ["F1", "ANDAR", "F1", {"op": "REPETIR", "n": 2, "body": ["ANDAR"]}, "F1"], "functions": {"F1": ["PEGAR", "ANDAR", "GIRAR_ESQ", "SOLTAR", "GIRAR_DIR"]}},
+  "hints": {
+    "pt": ["As entregas são iguais, mas a distância entre as esferas muda.", "Quando o trecho repetido aparece em lugares diferentes, uma função funciona melhor que um laço.", "Ponha em F1 uma entrega completa; no programa principal, ande o que faltar entre uma chamada e outra."],
+    "en": ["The deliveries are the same, but the distance between the spheres changes.", "When the repeated stretch shows up in different places, a function works better than a loop.", "Put one whole delivery in F1; in the main program, walk whatever is left between calls."]
+  },
+  "story": null
+}

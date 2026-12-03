@@ -1,0 +1,27 @@
+{
+  "schema": 1,
+  "id": "a1-15",
+  "chapter": 1,
+  "order": 14,
+  "title": {"pt": "Esteira Dupla", "en": "Double Belt"},
+  "teaches": ["rail"],
+  "grid": {"w": 7, "h": 3, "tiles": [">>>>>>.", ".......", "#######"]},
+  "entities": [
+    {"type": "android", "x": 0, "y": 1, "dir": "E"},
+    {"type": "sphere", "x": 1, "y": 1, "color": "none"},
+    {"type": "sphere", "x": 3, "y": 1, "color": "none"},
+    {"type": "receiver", "x": 6, "y": 0, "id": "r1"}
+  ],
+  "goal": {"allActive": ["r1"], "deliverAll": true},
+  "allowedCommands": ["ANDAR", "GIRAR_ESQ", "GIRAR_DIR", "PEGAR", "SOLTAR", "REPETIR"],
+  "memorySlots": 12,
+  "parSlots": 7,
+  "parTicks": 12,
+  "predict": {"enabled": false},
+  "referenceSolution": [{"op": "REPETIR", "n": 2, "body": ["PEGAR", "ANDAR", "ANDAR", "GIRAR_ESQ", "SOLTAR", "GIRAR_DIR"]}],
+  "hints": {
+    "pt": ["O trilho leva qualquer esfera até o receptor.", "Soltar uma esfera em cima do trilho já basta: ela rola sozinha.", "Não precisa caminhar até o fim: coloque cada esfera no trilho o quanto antes."],
+    "en": ["The rail carries any sphere to the receiver.", "Dropping a sphere on the rail is enough: it rolls by itself.", "No need to walk to the end: put each sphere on the rail as early as you can."]
+  },
+  "story": null
+}

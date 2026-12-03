@@ -1,0 +1,30 @@
+{
+  "schema": 1,
+  "id": "a3-06",
+  "chapter": 3,
+  "order": 12,
+  "title": {"pt": "Esteira Colorida", "en": "Colored Conveyor"},
+  "teaches": ["sensor", "color"],
+  "grid": {"w": 13, "h": 3, "tiles": ["############.", ">>>>>>>>>>>>.", "############."]},
+  "entities": [
+    {"type": "android", "x": 12, "y": 1, "dir": "W"},
+    {"type": "sphere", "x": 11, "y": 1, "color": "red"},
+    {"type": "sphere", "x": 6, "y": 1, "color": "blue"},
+    {"type": "sphere", "x": 0, "y": 1, "color": "red"},
+    {"type": "receiver", "x": 12, "y": 0, "id": "rv", "color": "red"},
+    {"type": "receiver", "x": 12, "y": 2, "id": "ra", "color": "blue"}
+  ],
+  "goal": {"allActive": ["rv", "ra"], "deliverAll": true},
+  "allowedCommands": ["ANDAR", "GIRAR_ESQ", "GIRAR_DIR", "PEGAR", "SOLTAR", "REPETIR", "SE", "REPETIR_ATE"],
+  "memorySlots": 12,
+  "parSlots": 12,
+  "parTicks": 16,
+  "energyBudget": 80,
+  "predict": {"enabled": false},
+  "referenceSolution": [{"op": "REPETIR", "n": 3, "body": [{"op": "REPETIR_ATE", "cond": "ESFERA_A_FRENTE", "body": ["GIRAR_DIR", "GIRAR_ESQ"]}, "PEGAR", {"op": "SE", "cond": "COR_VERMELHO", "then": ["GIRAR_DIR", "SOLTAR", "GIRAR_ESQ"], "else": ["GIRAR_ESQ", "SOLTAR", "GIRAR_DIR"]}]}],
+  "hints": {
+    "pt": ["Junte o que aprendeu: esperar a esfera e escolher pela cor.", "Use REPETIR_ATÉ para esperar e SE para decidir para que lado entregar.", "Em cada volta: espere uma esfera à frente, pegue, e SE for vermelha entregue em cima, SENÃO embaixo."],
+    "en": ["Combine what you learned: wait for the sphere and choose by color.", "Use REPEAT_UNTIL to wait and IF to decide which side to deliver to.", "Each round: wait for a sphere ahead, pick it up, and IF it is red deliver up, ELSE down."]
+  },
+  "story": null
+}

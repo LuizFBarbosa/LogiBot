@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "id": "a2-01",
+  "chapter": 2,
+  "order": 1,
+  "title": {"pt": "Interruptor", "en": "The Switch"},
+  "teaches": ["lever"],
+  "grid": {"w": 7, "h": 3, "tiles": ["#######", ".......", "#######"]},
+  "entities": [
+    {"type": "android", "x": 0, "y": 1, "dir": "E"},
+    {"type": "lever", "x": 5, "y": 1, "id": "l1"},
+    {"type": "lamp", "x": 6, "y": 1, "id": "k1", "input": "l1"}
+  ],
+  "goal": {"allActive": ["k1"]},
+  "allowedCommands": ["ANDAR", "GIRAR_ESQ", "GIRAR_DIR", "PEGAR", "SOLTAR", "ACIONAR", "REPETIR"],
+  "memorySlots": 6,
+  "parSlots": 3,
+  "parTicks": 5,
+  "predict": {"enabled": false},
+  "referenceSolution": [{"op": "REPETIR", "n": 4, "body": ["ANDAR"]}, "ACIONAR"],
+  "hints": {
+    "pt": ["A lâmpada está ligada à alavanca por um fio.", "ACIONAR muda a alavanca que está bem à frente do Android.", "Chegue até ficar de frente para a alavanca e só então use ACIONAR."],
+    "en": ["The lamp is wired to the lever.", "ACTIVATE flips the lever right in front of the Android.", "Walk until you face the lever, and only then ACTIVATE."]
+  },
+  "story": null
+}

@@ -1,0 +1,21 @@
+{
+  "schema": 1, "id": "a1-01", "chapter": 1, "order": 1,
+  "title": {"pt": "A Primeira Faísca", "en": "The First Spark"},
+  "teaches": ["sequence"],
+  "grid": {"w": 6, "h": 3, "tiles": ["######", "......", "######"]},
+  "entities": [
+    {"type": "android", "x": 0, "y": 1, "dir": "E"},
+    {"type": "sphere", "x": 2, "y": 1, "color": "none"},
+    {"type": "receiver", "x": 5, "y": 1, "id": "r1"}
+  ],
+  "goal": {"allActive": ["r1"]},
+  "allowedCommands": ["ANDAR", "PEGAR", "SOLTAR"],
+  "memorySlots": 8, "parSlots": 6, "parTicks": 6, "energyBudget": 30,
+  "predict": {"enabled": true, "mode": "sphereFinalTile", "target": "sphere:0"},
+  "referenceSolution": ["ANDAR","PEGAR","ANDAR","ANDAR","ANDAR","SOLTAR"],
+  "hints": {
+    "pt": ["Você precisa levar a esfera até o receptor.", "O Android só pode soltar a esfera no tile à frente dele.", "Pegue a esfera primeiro; depois ande até ficar de frente para o receptor."],
+    "en": ["You need to carry the sphere to the receiver.", "The Android can only drop the sphere on the tile in front of it.", "Pick up the sphere first, then walk until you face the receiver."]
+  },
+  "story": null
+}

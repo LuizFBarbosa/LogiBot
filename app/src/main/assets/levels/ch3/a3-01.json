@@ -1,0 +1,29 @@
+{
+  "schema": 1,
+  "id": "a3-01",
+  "chapter": 3,
+  "order": 2,
+  "title": {"pt": "Esteira", "en": "Conveyor"},
+  "teaches": ["conditional", "sensor"],
+  "grid": {"w": 17, "h": 2, "tiles": ["################.", ">>>>>>>>>>>>>>>>."]},
+  "entities": [
+    {"type": "android", "x": 16, "y": 1, "dir": "W"},
+    {"type": "sphere", "x": 15, "y": 1, "color": "none"},
+    {"type": "sphere", "x": 2, "y": 1, "color": "none"},
+    {"type": "sphere", "x": 1, "y": 1, "color": "none"},
+    {"type": "receiver", "x": 16, "y": 0, "id": "r1"}
+  ],
+  "goal": {"allActive": ["r1"], "deliverAll": true},
+  "allowedCommands": ["ANDAR", "GIRAR_ESQ", "GIRAR_DIR", "PEGAR", "SOLTAR", "REPETIR", "SE", "REPETIR_ATE"],
+  "memorySlots": 7,
+  "parSlots": 7,
+  "parTicks": 21,
+  "energyBudget": 40,
+  "predict": {"enabled": false},
+  "referenceSolution": ["GIRAR_DIR", {"op": "REPETIR", "n": 3, "body": [{"op": "REPETIR_ATE", "cond": "ESFERA_A_FRENTE", "body": ["GIRAR_ESQ"]}, "PEGAR", "GIRAR_DIR", "SOLTAR"]}],
+  "hints": {
+    "pt": ["As esferas chegam em momentos diferentes. Esperar sempre o mesmo tempo não funciona.", "REPETIR_ATÉ repete um bloco até um sensor ficar verdadeiro, como ESFERA_À_FRENTE.", "Gire até haver uma esfera à frente; depois pegue e entregue no receptor de cima."],
+    "en": ["The spheres arrive at different moments. Always waiting the same time does not work.", "REPEAT_UNTIL repeats a block until a sensor becomes true, like ESFERA_A_FRENTE.", "Turn until there is a sphere ahead; then pick it up and deliver it to the upper receiver."]
+  },
+  "story": null
+}

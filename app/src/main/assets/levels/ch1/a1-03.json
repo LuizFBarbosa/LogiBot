@@ -1,0 +1,21 @@
+{
+  "schema": 1, "id": "a1-03", "chapter": 1, "order": 4,
+  "title": {"pt": "Zigue-Zague", "en": "Zigzag"},
+  "teaches": ["turn"],
+  "grid": {"w": 6, "h": 5, "tiles": ["######", "#...##", "###.##", "###...", "######"]},
+  "entities": [
+    {"type": "android", "x": 1, "y": 1, "dir": "E"},
+    {"type": "sphere", "x": 2, "y": 1, "color": "none"},
+    {"type": "receiver", "x": 5, "y": 3, "id": "r1"}
+  ],
+  "goal": {"allActive": ["r1"]},
+  "allowedCommands": ["ANDAR", "GIRAR_ESQ", "GIRAR_DIR", "PEGAR", "SOLTAR"],
+  "memorySlots": 12, "parSlots": 9, "parTicks": 9, "energyBudget": 36,
+  "predict": {"enabled": false},
+  "referenceSolution": ["PEGAR","ANDAR","ANDAR","GIRAR_DIR","ANDAR","ANDAR","GIRAR_ESQ","ANDAR","SOLTAR"],
+  "hints": {
+    "pt": ["Observe o desenho do caminho: ele dobra duas vezes.", "O caminho tem três trechos retos ligados por duas curvas. Conte os passos de cada trecho.", "Estrutura: PEGAR, ANDAR ×?, GIRAR ?, ANDAR ×?, GIRAR ?, ANDAR ×?, SOLTAR. A primeira curva é para a direita."],
+    "en": ["Look at the shape of the path: it bends twice.", "The path has three straight stretches joined by two turns. Count the steps in each stretch.", "Structure: pick up, WALK ×?, TURN ?, WALK ×?, TURN ?, WALK ×?, drop. The first turn is to the right."]
+  },
+  "story": null
+}

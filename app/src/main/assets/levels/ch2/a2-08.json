@@ -1,0 +1,30 @@
+{
+  "schema": 1,
+  "id": "a2-08",
+  "chapter": 2,
+  "order": 20,
+  "title": {"pt": "Fábrica Acesa", "en": "Factory Lights"},
+  "teaches": ["gate", "door"],
+  "grid": {"w": 10, "h": 3, "tiles": ["#.#.#####.", "..........", "##########"]},
+  "entities": [
+    {"type": "android", "x": 0, "y": 1, "dir": "E"},
+    {"type": "sphere", "x": 1, "y": 1, "color": "none"},
+    {"type": "lever", "x": 1, "y": 0, "id": "l1"},
+    {"type": "lever", "x": 3, "y": 0, "id": "l2"},
+    {"type": "gate", "x": 9, "y": 0, "id": "g1", "op": "AND", "inputs": ["l1", "l2"]},
+    {"type": "door", "x": 6, "y": 1, "id": "d1", "input": "g1"},
+    {"type": "receiver", "x": 9, "y": 1, "id": "r1"}
+  ],
+  "goal": {"allActive": ["r1"]},
+  "allowedCommands": ["ANDAR", "GIRAR_ESQ", "GIRAR_DIR", "PEGAR", "SOLTAR", "ACIONAR", "REPETIR", "F1", "F2"],
+  "memorySlots": 14,
+  "parSlots": 11,
+  "parTicks": 16,
+  "predict": {"enabled": false},
+  "referenceSolution": {"main": ["PEGAR", "F1", "ANDAR", "F1", {"op": "REPETIR", "n": 5, "body": ["ANDAR"]}, "SOLTAR"], "functions": {"F1": ["ANDAR", "GIRAR_ESQ", "ACIONAR", "GIRAR_DIR"]}},
+  "hints": {
+    "pt": ["A porta final só abre com as duas alavancas ligadas.", "Você precisa levar a esfera e ligar as alavancas no caminho, sem soltá-la.", "Uma função que dá um passo e aciona a alavanca de cima serve para as duas alavancas."],
+    "en": ["The last door only opens with both levers on.", "You must carry the sphere and flip the levers on the way, without dropping it.", "A function that takes a step and flips the upper lever works for both levers."]
+  },
+  "story": null
+}

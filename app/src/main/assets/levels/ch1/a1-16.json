@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "id": "a1-16",
+  "chapter": 1,
+  "order": 15,
+  "title": {"pt": "Tempo Certo", "en": "Just in Time"},
+  "teaches": ["rail"],
+  "grid": {"w": 8, "h": 3, "tiles": [">>>>>>>~", "###.####", "###.####"]},
+  "entities": [
+    {"type": "android", "x": 3, "y": 1, "dir": "E"},
+    {"type": "sphere", "x": 0, "y": 0, "color": "none"},
+    {"type": "receiver", "x": 3, "y": 2, "id": "r1"}
+  ],
+  "goal": {"allActive": ["r1"]},
+  "allowedCommands": ["ANDAR", "GIRAR_ESQ", "GIRAR_DIR", "PEGAR", "SOLTAR", "REPETIR"],
+  "memorySlots": 8,
+  "parSlots": 6,
+  "parTicks": 7,
+  "predict": {"enabled": false},
+  "referenceSolution": [{"op": "REPETIR", "n": 3, "body": ["GIRAR_DIR"]}, "PEGAR", {"op": "REPETIR", "n": 2, "body": ["GIRAR_DIR"]}, "SOLTAR"],
+  "hints": {
+    "pt": ["A esfera desliza pelo trilho e cai no vazio se ninguém pegar.", "O Android pode pegar uma esfera que está sobre o trilho, mas precisa estar olhando para ela na hora certa.", "A esfera anda uma casa por passo. Conte quando ela passa na sua frente e gire enquanto espera."],
+    "en": ["The sphere slides along the rail and falls into the void if nobody catches it.", "The Android can pick up a sphere on the rail, but it must be facing it at the right moment.", "The sphere moves one tile per step. Count when it passes in front of you and turn while you wait."]
+  },
+  "story": null
+}
